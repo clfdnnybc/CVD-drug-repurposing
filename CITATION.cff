@@ -13,5 +13,6 @@ references:
     journal: Journal of Translational Medicine
     year: 2026
     authors:
-      - family-names: "<family name>"
-        given-names: "<given name>"
+      - family-names: "Song"
+        given-names: "Xueyan"
+        affiliation: "School of Agriculture and Biotechnology, Sun Yat-sen University, Shenzhen 518107, China"

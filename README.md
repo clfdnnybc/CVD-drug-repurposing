@@ -199,7 +199,7 @@ version, and where to obtain it. Derived tables supporting the manuscript are in
   title   = {A genetics-anchored multi-evidence framework integrating multi-tissue
              transcriptome-wide association, functional annotation and transcriptional
              reversal for cardiovascular drug repurposing},
-  author  = {<author list>},
+  author  = {Song, Xueyan},
   journal = {Journal of Translational Medicine},
   year    = {2026}
 }
