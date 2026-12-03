@@ -1,0 +1,343 @@
+gene,status,top_cvd_disease,score
+SLC22A3,HAS_CVD,coronary artery disorder (0.53),11
+ICA1L,HAS_CVD,coronary artery disorder (0.30),15
+NBEAL1,HAS_CVD,coronary artery disorder (0.35),14
+WDR12,HAS_CVD,coronary artery disorder (0.21),11
+FES,HAS_CVD,hypertensive disorder (0.62),11
+ABO,HAS_CVD,venous thromboembolism (0.58),14
+GGCX,HAS_CVD,coronary artery disorder (0.30),10
+CARF,HAS_CVD,coronary artery disorder (0.28),9
+CCDC97,HAS_CVD,coronary artery disorder (0.29),11
+TGFB1,HAS_CVD,coronary artery disorder (0.59),9
+FHL3,HAS_CVD,coronary artery disorder (0.40),4
+UTP11,HAS_CVD,stroke disorder (0.14),4
+MAP1S,HAS_CVD,coronary artery disorder (0.41),6
+MRAS,HAS_CVD,coronary artery disorder (0.52),13
+PSRC1,HAS_CVD,heart disorder (0.40),19
+KCNK3,HAS_CVD,"pulmonary hypertension, primary, 4 (0.75)",12
+GUCY1A3,HAS_CVD,coronary artery disorder (0.74),14
+MIA3,HAS_CVD,coronary artery disorder (0.50),11
+FGD6,HAS_CVD,coronary artery disorder (0.40),8
+ILF3,HAS_CVD,familial hypercholesterolemia (0.12),1
+TMEM136,HAS_CVD,coronary artery disorder (0.27),3
+FER,HAS_CVD,coronary artery disorder (0.45),8
+APOE,HAS_CVD,hyperlipoproteinemia type 3 (0.80),12
+LPL,HAS_CVD,familial lipoprotein lipase deficiency (0.88),19
+OPRL1,HAS_CVD,cardiovascular disorder (0.22),3
+SMARCA4,NO_CVD,,
+VAMP5,HAS_CVD,coronary artery disorder (0.19),9
+TMEM133,NO_CVD,,
+ARHGEF12,NO_CVD,,
+NUDCD3,NO_CVD,,
+MRPL9,HAS_CVD,angina pectoris (0.13),3
+TRAPPC3,NO_CVD,,
+ZNF652,HAS_CVD,hypertensive disorder (0.52),10
+SMG6,HAS_CVD,coronary artery disorder (0.35),10
+PRRT1,HAS_CVD,coronary artery disorder (0.01),1
+LIPA,HAS_CVD,coronary artery disorder (0.56),18
+DNM2,NO_CVD,,
+CFDP1,HAS_CVD,angina pectoris (0.19),14
+TCF21,HAS_CVD,coronary artery disorder (0.56),16
+GUCY1B3,HAS_CVD,angina pectoris (0.68),13
+LINC01023,NO_CVD,,
+ZPR1,HAS_CVD,coronary artery disorder (0.38),16
+RGS19,HAS_CVD,coronary artery disorder (0.38),5
+MPL,NO_CVD,,
+USP39,NO_CVD,,
+ENPEP,HAS_CVD,hypertensive disorder (0.68),9
+MIAT,HAS_CVD,aortic stenosis (0.09),5
+HMBS,HAS_CVD,coronary artery disorder (0.49),3
+RP11-20J15.3,NO_CVD,,
+PRKCE,HAS_CVD,hypertensive disorder (0.51),6
+EDNRA,HAS_CVD,hypertensive disorder (0.69),21
+FURIN,HAS_CVD,hypertensive disorder (0.58),12
+ADAMTS7,HAS_CVD,coronary artery disorder (0.58),18
+NOS3,HAS_CVD,hypertensive disorder (0.54),16
+SLC22A1,HAS_CVD,Hypercholesterolemia (0.54),15
+SF3A3,HAS_CVD,coronary artery disorder (0.37),9
+KANK2,HAS_CVD,hypertensive disorder (0.37),6
+CNNM2,HAS_CVD,hypertensive disorder (0.39),3
+SPC24,HAS_CVD,"hypercholesterolemia, familial, 1 (0.51)",7
+FAM177B,HAS_CVD,myocardial infarction (0.31),8
+BMP1,HAS_CVD,coronary artery disorder (0.30),9
+PHB,HAS_CVD,coronary artery disorder (0.46),7
+ARMC8,HAS_CVD,coronary artery disorder (0.03),3
+MICA,HAS_CVD,aortic stenosis (0.09),1
+MED8,HAS_CVD,hypertensive disorder (0.09),2
+ABCG5,HAS_CVD,Hypercholesterolemia (0.63),10
+ELOVL1,HAS_CVD,hypertensive disorder (0.06),1
+SLC5A3,HAS_CVD,coronary artery disorder (0.31),16
+CETP,HAS_CVD,cholesterol-ester transfer protein deficiency (0.73),14
+SLC35G2,HAS_CVD,coronary atherosclerosis (0.19),5
+CORO6,HAS_CVD,coronary artery disorder (0.38),4
+MAP3K2,HAS_CVD,venous thromboembolism (0.35),4
+MTAP,HAS_CVD,coronary artery disorder (0.42),10
+CDKN2B,HAS_CVD,coronary artery disorder (0.53),5
+FGB,HAS_CVD,deep vein thrombosis (0.46),6
+CTB-30L5.1,NO_CVD,,
+VAMP8,HAS_CVD,coronary artery disorder (0.33),10
+TIMM29,HAS_CVD,coronary artery disorder (0.06),3
+AIDA,HAS_CVD,cardiovascular disorder (0.31),8
+TMEM170A,HAS_CVD,aortic stenosis (0.12),14
+MORF4L1,HAS_CVD,coronary artery disorder (0.41),12
+EHBP1,HAS_CVD,coronary artery disorder (0.29),3
+STBD1,HAS_CVD,Increased blood pressure (0.13),3
+LKAAEAR1,HAS_CVD,coronary artery disorder (0.05),3
+NOTCH4,HAS_CVD,congenital heart disease (0.12),1
+OAZ3,HAS_CVD,coronary artery disorder (0.23),4
+ATP5G1,HAS_CVD,coronary artery disorder (0.26),5
+TMEM106B,HAS_CVD,coronary artery disorder (0.29),2
+NSRP1,HAS_CVD,spontaneous coronary artery dissection (0.22),6
+CELF3,HAS_CVD,coronary artery disorder (0.25),1
+IL20RB,NO_CVD,,
+STAG3,NO_CVD,,
+EIF2B2,HAS_CVD,coronary artery disorder (0.13),2
+PHACTR1,HAS_CVD,coronary artery disorder (0.57),19
+AP000318.2,NO_CVD,,
+MRPS6,HAS_CVD,Hypercholesterolemia (0.18),16
+LINC00310,HAS_CVD,spontaneous coronary artery dissection (0.01),3
+KCNE2,HAS_CVD,myocardial infarction (0.35),17
+WWP2,HAS_CVD,coronary atherosclerosis (0.46),10
+MAT2A,HAS_CVD,familial thoracic aortic aneurysm and aortic dissection (0.42),12
+ATG9B,NO_CVD,,
+KIAA1462,HAS_CVD,coronary artery disorder (0.58),11
+CDH13,HAS_CVD,coronary artery disorder (0.57),12
+TWIST1,HAS_CVD,coronary artery disorder (0.52),13
+PDGFD,HAS_CVD,coronary artery disorder (0.40),6
+NECTIN2,HAS_CVD,coronary atherosclerosis (0.14),2
+MAN2A2,HAS_CVD,coronary artery disorder (0.25),5
+HAPLN3,HAS_CVD,coronary artery disorder (0.20),10
+TAF1A,HAS_CVD,coronary artery disorder (0.38),9
+BCAR1,HAS_CVD,stroke disorder (0.29),3
+INPP5B,HAS_CVD,coronary artery disorder (0.42),8
+HHIPL1,HAS_CVD,coronary artery disorder (0.56),17
+NT5C2,HAS_CVD,heart disorder (0.35),3
+SPRR2E,NO_CVD,,
+ESYT3,HAS_CVD,coronary artery disorder (0.12),8
+FGA,HAS_CVD,deep vein thrombosis (0.50),7
+MAP7D1,HAS_CVD,heart failure (0.02),2
+CAMK1D,HAS_CVD,coronary artery disorder (0.36),1
+CCDC158,HAS_CVD,stroke disorder (0.17),5
+WNT3,HAS_CVD,coronary atherosclerosis (0.34),3
+HECTD4,HAS_CVD,hypertensive disorder (0.41),6
+CELSR2,HAS_CVD,coronary artery disorder (0.60),21
+FLOT2,HAS_CVD,hypertensive disorder (0.23),1
+ZNF74,HAS_CVD,aortic stenosis (0.01),3
+SEMA5A,HAS_CVD,coronary artery disorder (0.55),4
+LDLR,HAS_CVD,"hypercholesterolemia, familial, 1 (0.88)",19
+ATP2B1,HAS_CVD,hypertensive disorder (0.55),10
+SLC19A2,HAS_CVD,heart disorder (0.22),8
+IL6R,HAS_CVD,coronary artery disorder (0.60),11
+FCHO1,HAS_CVD,coronary artery disorder (0.35),5
+PHYHIP,HAS_CVD,coronary artery disorder (0.04),9
+COL8A2,NO_CVD,,
+TMEM59,HAS_CVD,stroke disorder (0.01),1
+CHRNB4,HAS_CVD,hypertensive disorder (0.47),9
+HHIPL2,HAS_CVD,coronary artery disorder (0.16),3
+AGPAT1,NO_CVD,,
+ABCG8,HAS_CVD,Hypercholesterolemia (0.68),8
+BUD13,HAS_CVD,Hypercholesterolemia (0.32),11
+SENP1,HAS_CVD,cardiac hypertrophy (0.09),1
+TUB,HAS_CVD,coronary atherosclerosis (0.14),2
+REST,HAS_CVD,coronary artery disorder (0.56),5
+RP11-98D18.17,NO_CVD,,
+MAP1LC3A,HAS_CVD,Thromboembolism (0.17),6
+UFL1,HAS_CVD,hypertensive disorder (0.24),4
+DHX36,HAS_CVD,myocardial ischemia (0.37),7
+EFCAB5,NO_CVD,,
+SSH2,HAS_CVD,aortic disorder (0.20),1
+THOC5,NO_CVD,,
+HMGN1,HAS_CVD,Abnormal thrombosis (0.05),3
+RP11-1079K10.3,NO_CVD,,
+CELSR3,HAS_CVD,myocardial infarction (0.07),1
+ZC2HC1C,HAS_CVD,abdominal aortic aneurysm (0.04),2
+TMED4,HAS_CVD,Hypercholesterolemia (0.08),2
+EXOC3L2,HAS_CVD,coronary artery disorder (0.35),5
+CYP4V2,HAS_CVD,coronary artery disorder (0.42),6
+RPL7A,HAS_CVD,myocardial infarction (0.10),2
+CTRB2,HAS_CVD,coronary artery disorder (0.46),3
+SERPINH1,HAS_CVD,coronary artery disorder (0.55),6
+DDX39B,NO_CVD,,
+GIPR,HAS_CVD,hypertensive disorder (0.47),4
+RP11-77K12.9,NO_CVD,,
+FUK,HAS_CVD,angina pectoris (0.16),4
+RNF5,HAS_CVD,myocardial infarction (0.08),2
+TCTA,HAS_CVD,coronary artery disorder (0.06),2
+RP11-540A21.2,NO_CVD,,
+MED22,HAS_CVD,stroke disorder (0.16),2
+TMEM150A,HAS_CVD,heart disorder (0.00),2
+CTB-31O20.2,NO_CVD,,
+SYMPK,HAS_CVD,heart disorder (0.25),4
+GNGT2,HAS_CVD,coronary artery disorder (0.08),5
+SLC50A1,NO_CVD,,
+VMP1,HAS_CVD,abdominal aortic aneurysm (0.28),2
+CDC20,NO_CVD,,
+GAL3ST4,HAS_CVD,coronary artery disorder (0.03),1
+NCK1,HAS_CVD,essential hypertension (0.25),5
+ZNF789,NO_CVD,,
+LINC01277,NO_CVD,,
+PROC,HAS_CVD,venous thromboembolism (0.77),10
+RP11-110I1.14,NO_CVD,,
+COG5,HAS_CVD,portal hypertension (0.19),11
+CDKN2A,HAS_CVD,coronary artery disorder (0.52),3
+PLPP3,HAS_CVD,coronary artery disorder (0.55),14
+NME9,HAS_CVD,cardiovascular disorder (0.20),10
+ILF3-AS1,NO_CVD,,
+PLEKHA1,HAS_CVD,ischemic stroke (0.34),3
+EGFL8,NO_CVD,,
+DCPS,HAS_CVD,coronary atherosclerosis (0.13),2
+CTD-2228A4.1,NO_CVD,,
+JPH2,HAS_CVD,hypertensive disorder (0.54),6
+GPC2,NO_CVD,,
+TBPL1,HAS_CVD,hypertensive disorder (0.18),4
+TAGLN2,HAS_CVD,pulmonary arterial hypertension (0.08),2
+HCP5B,NO_CVD,,
+FDX1,HAS_CVD,coronary artery disorder (0.47),5
+TDRKH,HAS_CVD,coronary artery disorder (0.32),2
+YIPF2,HAS_CVD,coronary artery disorder (0.04),4
+ZNF467,NO_CVD,,
+SIPA1,HAS_CVD,coronary artery disorder (0.35),4
+ARNT,NO_CVD,,
+SARS,NO_CVD,,
+RP11-107N15.1,NO_CVD,,
+LRAT,HAS_CVD,venous thromboembolism (0.20),1
+ZFP36L2,HAS_CVD,myocardial infarction (0.25),3
+B9D2,HAS_CVD,coronary artery disorder (0.38),6
+ARHGEF26,HAS_CVD,aortic stenosis (0.39),10
+GGT7,HAS_CVD,angina pectoris (0.29),9
+GSTM4,HAS_CVD,cardiovascular disorder (0.01),1
+PBX2,NO_CVD,,
+PLRG1,HAS_CVD,venous thromboembolism (0.14),9
+F5,HAS_CVD,ischemic stroke (0.66),11
+HNRNPUL1,HAS_CVD,coronary artery disorder (0.08),8
+CTRB1,HAS_CVD,coronary artery disorder (0.49),3
+SNF8,HAS_CVD,hypertensive disorder (0.16),4
+ARHGAP40,HAS_CVD,sudden cardiac arrest (0.06),8
+CNPY4,NO_CVD,,
+CCDC181,HAS_CVD,deep vein thrombosis (0.12),5
+LAYN,HAS_CVD,hypertensive disorder (0.36),6
+POC1B,HAS_CVD,coronary artery disorder (0.27),5
+UBE2Z,HAS_CVD,hypertensive disorder (0.13),5
+ABI2,NO_CVD,,
+MAPK1,HAS_CVD,congenital heart disease (0.49),1
+ZNF503-AS1,NO_CVD,,
+ARNTL,HAS_CVD,hypertensive disorder (0.45),6
+GATS,NO_CVD,,
+LYPD3,HAS_CVD,hyperlipoproteinemia type V (0.04),4
+FZD7,NO_CVD,,
+ANXA11,NO_CVD,,
+PVRIG,NO_CVD,,
+SUMO1,HAS_CVD,coronary artery disorder (0.09),3
+CYP21A2,HAS_CVD,Abnormality of the cardiovascular system (0.18),1
+EHBP1L1,HAS_CVD,angina pectoris (0.43),4
+SYT15,NO_CVD,,
+SWAP70,HAS_CVD,hypertensive disorder (0.58),8
+MTF1,NO_CVD,,
+CYP46A1,HAS_CVD,myocardial infarction (0.34),13
+ZMYM4,HAS_CVD,homozygous familial hypercholesterolemia (0.06),8
+C12orf73,HAS_CVD,venous thromboembolism (0.05),1
+APOB,HAS_CVD,"hypercholesterolemia, autosomal dominant, type B (0.81)",18
+PITX2,HAS_CVD,stroke disorder (0.45),8
+BSN,NO_CVD,,
+ZC3HC1,HAS_CVD,coronary artery disorder (0.59),14
+NCOA6,HAS_CVD,coronary artery disorder (0.15),3
+SPERT,HAS_CVD,stroke disorder (0.02),1
+KCNK5,HAS_CVD,coronary artery disorder (0.46),7
+SIK2,HAS_CVD,cardiovascular disorder (0.15),3
+ELP6,NO_CVD,,
+HNF1A,HAS_CVD,coronary artery disorder (0.60),8
+POU5F1,NO_CVD,,
+POLR2C,HAS_CVD,coronary atherosclerosis (0.40),2
+F11,HAS_CVD,venous thromboembolism (0.67),13
+LINC00840,NO_CVD,,
+SNRK,HAS_CVD,Hypercholesterolemia (0.27),3
+RP11-834C11.6,NO_CVD,,
+COL9A2,NO_CVD,,
+MRVI1,HAS_CVD,coronary artery disorder (0.39),6
+MTMR3,HAS_CVD,stroke disorder (0.17),1
+DOCK5,HAS_CVD,coronary artery disorder (0.41),4
+COL4A1,HAS_CVD,retinal arterial tortuosity (0.69),10
+LRRC2,HAS_CVD,cardiac hypertrophy (0.02),1
+CDKN2D,NO_CVD,,
+NOA1,HAS_CVD,coronary artery disorder (0.10),4
+RNF181,HAS_CVD,coronary artery disorder (0.08),8
+HTRA1,HAS_CVD,coronary artery disorder (0.48),3
+SLC44A2,HAS_CVD,venous thromboembolism (0.44),11
+PTRH2,HAS_CVD,hypertensive disorder (0.05),1
+DDX59,HAS_CVD,coronary artery disorder (0.32),3
+CCDC71L,HAS_CVD,hypertensive disorder (0.29),14
+PCSK9,HAS_CVD,familial hypercholesterolemia (0.86),21
+HSP90B1,HAS_CVD,venous thromboembolism (0.19),2
+LINC00472,HAS_CVD,acute myocardial infarction (0.02),1
+ALDH2,HAS_CVD,ischemic stroke (0.45),7
+STKLD1,NO_CVD,,
+GPANK1,NO_CVD,,
+RP11-667K14.3,NO_CVD,,
+RIIAD1,HAS_CVD,angina pectoris (0.06),3
+RP11-758H9.2,NO_CVD,,
+FGF5,HAS_CVD,hypertensive disorder (0.62),14
+UMPS,HAS_CVD,coronary artery disorder (0.51),5
+VPS11,HAS_CVD,coronary artery disorder (0.30),3
+GALNT4,HAS_CVD,coronary artery disorder (0.25),9
+ZNF337,NO_CVD,,
+NANP,HAS_CVD,myocardial infarction (0.02),7
+WASHC5,HAS_CVD,familial hypercholesterolemia (0.05),1
+RAD9B,HAS_CVD,aortic stenosis (0.04),1
+VPS29,HAS_CVD,aortic stenosis (0.11),2
+PSMA5,NO_CVD,,
+RP1-81D8.3,NO_CVD,,
+PLG,HAS_CVD,myocardial infarction (0.52),9
+LPA,HAS_CVD,cardiovascular disorder (0.66),21
+ATXN7L2,HAS_CVD,homozygous familial hypercholesterolemia (0.05),10
+LIPC,HAS_CVD,Hypercholesterolemia (0.58),8
+TDG,HAS_CVD,venous thromboembolism (0.23),7
+SHROOM3,HAS_CVD,coronary artery disorder (0.45),7
+SYPL2,HAS_CVD,stroke disorder (0.12),1
+PTAFR,NO_CVD,,
+CARM1,HAS_CVD,Hypercholesterolemia (0.15),1
+FGG,HAS_CVD,deep vein thrombosis (0.57),7
+DCST2,HAS_CVD,venous thromboembolism (0.13),1
+POMC,HAS_CVD,cardiovascular disorder (0.34),2
+BCAM,NO_CVD,,
+TUBG1,NO_CVD,,
+TOMM40,HAS_CVD,coronary artery disorder (0.19),5
+ACAD10,HAS_CVD,coronary artery disorder (0.21),5
+ACSS2,HAS_CVD,coronary artery disorder (0.15),2
+REEP4,HAS_CVD,cardiovascular disorder (0.04),1
+RPRML,HAS_CVD,cardioembolic stroke (0.20),12
+PIK3R2,NO_CVD,,
+RP11-398J10.2,NO_CVD,,
+CXCL12,HAS_CVD,coronary artery disorder (0.34),10
+ADORA2A,HAS_CVD,cardiovascular disorder (0.52),3
+DENND5A,HAS_CVD,ocular hypertension (0.34),5
+CTU1,NO_CVD,,
+PCCB,HAS_CVD,hypertensive disorder (0.45),11
+CIB4,HAS_CVD,hypertensive disorder (0.10),5
+AS3MT,HAS_CVD,hypertensive disorder (0.22),3
+RNF40,HAS_CVD,hypertensive disorder (0.03),1
+FN1,HAS_CVD,coronary artery disorder (0.59),8
+NAA25,HAS_CVD,angina pectoris (0.22),7
+PGBD4,HAS_CVD,stroke disorder (0.05),2
+TSPAN14,HAS_CVD,coronary artery disorder (0.49),8
+SGSM2,HAS_CVD,heart disorder (0.04),4
+C10orf142,NO_CVD,,
+SORT1,HAS_CVD,coronary artery disorder (0.62),21
+ATP2B1-AS1,HAS_CVD,myocardial infarction (0.00),2
+FAM220A,HAS_CVD,hypertensive disorder (0.07),8
+POLR2B,HAS_CVD,coronary artery disorder (0.10),2
+PTPN11,HAS_CVD,Abnormality of the cardiovascular system (0.57),4
+SNHG18,HAS_CVD,heart failure (0.02),1
+PTRF,HAS_CVD,pulmonary arterial hypertension (0.07),2
+FLNC,HAS_CVD,Abnormality of the cardiovascular system (0.57),4
+SZT2,HAS_CVD,hypertensive disorder (0.10),1
+ELAC2,NO_CVD,,
+SMAD3,HAS_CVD,aneurysm-osteoarthritis syndrome (0.82),6
+CRIM1,HAS_CVD,hypertensive disorder (0.39),4
+TMEM116,HAS_CVD,hypertensive disorder (0.13),3
+POLR2E,NO_CVD,,
+SSPO,NO_CVD,,
+MAFTRR,NO_CVD,,
+TLR3,HAS_CVD,venous thromboembolism (0.48),2
+APOC2,HAS_CVD,familial apolipoprotein C-II deficiency (0.77),13
+BSND,HAS_CVD,coronary artery disorder (0.10),2
+SMAD9,HAS_CVD,"pulmonary hypertension, primary, 2 (0.69)",7

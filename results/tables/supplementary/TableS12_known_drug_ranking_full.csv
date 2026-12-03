@@ -1,0 +1,37 @@
+dn,drug,class,pert_iname,n_top100,n_tissues,n_traits,avg_rank,rank_pos,pct
+lovastatin,lovastatin,Statin,lovastatin,81,32,29,90.6666666666667,26.5,0.200135941394155
+simvastatin,simvastatin,Statin,simvastatin,60,32,25,72.8,76,0.573974775319085
+atorvastatin,atorvastatin,Statin,atorvastatin,49,28,21,78.6938775510204,134.5,1.01578430632127
+pravastatin,pravastatin,Statin,pravastatin,47,23,23,84.0425531914894,152,1.14794955063817
+ramipril,ramipril,ACEI,ramipril,39,15,10,71.3076923076923,241,1.82010422173552
+amiodarone,amiodarone,Antiarrhythmic,amiodarone,37,26,26,83.527027027027,269.5,2.03534476248018
+verapamil,verapamil,CCB,verapamil,37,24,25,68.7432432432432,269.5,2.03534476248018
+losartan,losartan,ARB,losartan,34,23,19,84.0735294117647,309.5,2.33743674949022
+digoxin,digoxin,Antiarrhythmic,digoxin,28,20,14,75.3928571428572,446.5,3.37210180499962
+warfarin,warfarin,Anticoagulant,warfarin,28,17,19,85.8214285714286,446.5,3.37210180499962
+nifedipine,nifedipine,CCB,nifedipine,27,17,16,85.7407407407407,473,3.57223774639378
+enalapril,enalapril,ACEI,enalapril,25,18,14,88.68,538.5,4.06691337512272
+carvedilol,carvedilol,Beta-blocker,carvedilol,21,14,9,96.8571428571429,691.5,5.22241522543615
+rosuvastatin,rosuvastatin,Statin,rosuvastatin,19,13,10,72.5263157894737,818,6.17778113435541
+ezetimibe,ezetimibe,Other lipid-lowering,ezetimibe,18,11,12,65.8055555555556,887,6.69888981194774
+diltiazem,diltiazem,CCB,diltiazem,17,12,15,84.0294117647059,959.5,7.24643153840344
+fenofibrate,fenofibrate,Other lipid-lowering,fenofibrate,17,10,11,88.6176470588235,959.5,7.24643153840344
+bisoprolol,bisoprolol,Beta-blocker,bisoprolol,16,12,10,71.5,1041.5,7.86572011177404
+sotalol,sotalol,Antiarrhythmic,sotalol,16,12,12,79.3125,1041.5,7.86572011177404
+telmisartan,telmisartan,ARB,telmisartan,16,10,9,94.3125,1041.5,7.86572011177404
+metoprolol,metoprolol,Beta-blocker,metoprolol,14,11,9,113.821428571429,1253.5,9.46680764292727
+valsartan,valsartan,ARB,valsartan,14,11,10,80.5357142857143,1253.5,9.46680764292727
+amlodipine,amlodipine,CCB,amlodipine,13,10,9,82.6923076923077,1409,10.6411902424288
+irbesartan,irbesartan,ARB,irbesartan,12,8,11,68.3333333333333,1604,12.1138886791028
+clopidogrel,clopidogrel,Anticoagulant,clopidogrel,11,9,7,63.3181818181818,1837.5,13.8773506532739
+fluvastatin,fluvastatin,Statin,fluvastatin,10,8,10,89.85,2097.5,15.8409485688392
+perindopril,perindopril,ACEI,perindopril,10,8,7,97.9,2097.5,15.8409485688392
+propranolol,propranolol,Beta-blocker,propranolol,8,6,6,53,2836.5,21.4220980288498
+flecainide,flecainide,Antiarrhythmic,flecainide,5,4,4,52.4,4660,35.1937164866702
+spironolactone,spironolactone,Diuretic,spironolactone,5,5,4,116.1,4660,35.1937164866702
+olmesartan,olmesartan,ARB,olmesartan,4,3,4,120.125,5665,42.7837776602976
+atenolol,atenolol,Beta-blocker,atenolol,2,2,2,80,8901,67.2230194094102
+pitavastatin,pitavastatin,Statin,pitavastatin,2,2,2,35.25,8901,67.2230194094102
+candesartan,candesartan,ARB,candesartan,1,1,1,69.5,11661.5,88.0711426629409
+furosemide,furosemide,Diuretic,furosemide,1,1,1,46,11661.5,88.0711426629409
+rivaroxaban,rivaroxaban,Anticoagulant,rivaroxaban,1,1,1,19.5,11661.5,88.0711426629409

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "A genetics-anchored multi-evidence framework for cardiovascular drug repurposing"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+references:
+  - type: article
+    title: >-
+      A genetics-anchored multi-evidence framework integrating multi-tissue
+      transcriptome-wide association, functional annotation and transcriptional
+      reversal for cardiovascular drug repurposing
+    journal: Journal of Translational Medicine
+    year: 2026
+    authors:
+      - family-names: "<family name>"
+        given-names: "<given name>"

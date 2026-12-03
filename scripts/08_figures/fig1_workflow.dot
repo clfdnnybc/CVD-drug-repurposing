@@ -1,0 +1,70 @@
+digraph workflow {
+  graph [rankdir=LR, splines=spline, nodesep=0.12, ranksep=0.75,
+         bgcolor=white, fontname="Nimbus Sans", margin=0.02, pad=0.06, size="6.69,8.7"];
+
+  node [fontname="Nimbus Sans", fontsize=20, shape=box, style="rounded,filled",
+        penwidth=0.9, margin="0.14,0.07"];
+  edge [fontname="Nimbus Sans", fontsize=16, penwidth=1.3, arrowsize=0.7];
+
+  subgraph cluster_disease {
+    label="1  Disease transcriptomic signature"; labelloc=t; fontsize=21;
+    style="rounded,filled"; fillcolor="#EAF1F8"; color="#4C78A8"; penwidth=1.2;
+    gw [label="38 cardiovascular GWAS\n(IEU OpenGWAS)", fillcolor="#D6E4F0", color="#4C78A8"];
+    sx [label="S-PrediXcan\n(GTEx v8, 49 tissues)", fillcolor="#FFFFFF", color="#4C78A8"];
+    tg [label="TWAS disease genes\n(947 unique genes)", fillcolor="#FFFFFF", color="#4C78A8"];
+    dz [label="Disease Z-score vectors\n(49 tissues × 38 traits)", fillcolor="#B3CBE3", color="#4C78A8"];
+    gv [label="Genetic validation\n(colocalization · SMR · MAGMA)", fillcolor="#FFFFFF", color="#4C78A8", style="rounded,filled,dashed"];
+    sp1 [label="", width=4.8, height=0.02, style=invis];
+    {rank=same; gw; sx; tg; dz; sp1;}
+    dz -> tg -> sx -> gw [dir=back];
+    tg -> gv [style=dashed, color="#4C78A8", dir=none];
+  }
+
+  subgraph cluster_drug {
+    label="2  Drug perturbation signatures"; labelloc=t; fontsize=21;
+    style="rounded,filled"; fillcolor="#EAF4EE"; color="#4FA37F"; penwidth=1.2;
+    lx [label="LINCS L1000 (GSE92742)\n205,034 sig_ids · 19,811 compounds", fillcolor="#D6EEE0", color="#4FA37F"];
+    pz [label="Drug perturbation Z-scores\n(978 landmark genes)", fillcolor="#FFFFFF", color="#4FA37F"];
+    {rank=same; lx; pz;}
+    pz -> lx [dir=back];
+  }
+
+  subgraph cluster_core {
+    label="3  Reversal-based scoring"; labelloc=t; fontsize=21;
+    style="rounded,filled"; fillcolor="#FBEEE6"; color="#D2691E"; penwidth=1.2;
+    rc  [label="Pearson + Spearman\nreversal correlation", fillcolor="#F7D9C4", color="#D2691E", penwidth=1.8];
+    rk  [label="Top-100 per tissue–trait\n→ drug occurrence ranking", fillcolor="#FFFFFF", color="#D2691E"];
+    cand[label="Candidate drug ranking", fillcolor="#F7D9C4", color="#D2691E", penwidth=1.8];
+    {rank=same; rc; rk; cand;}
+    cand -> rk -> rc [dir=back];
+  }
+
+  subgraph cluster_down {
+    label="4  Validation and characterization"; labelloc=t; fontsize=21;
+    style="rounded,filled"; fillcolor="#F3EEF8"; color="#7B5BA6"; penwidth=1.2;
+    ppi[label="PPI network / pathway /\ndruggability (TWAS)", fillcolor="#FFFFFF", color="#7B5BA6"];
+    mr [label="pQTL Mendelian randomization", fillcolor="#FFFFFF", color="#7B5BA6"];
+    dt [label="DTSEA target enrichment", fillcolor="#FFFFFF", color="#7B5BA6"];
+    at [label="ATC class + indication\nstratification", fillcolor="#FFFFFF", color="#7B5BA6"];
+    ct [label="CTD cross-reference", fillcolor="#FFFFFF", color="#7B5BA6"];
+    dk [label="Molecular docking /\nvirtual screening", fillcolor="#FFFFFF", color="#7B5BA6"];
+    vt [label="Multi-evidence ranking\n(final candidates)", fillcolor="#DCD0EE", color="#7B5BA6", penwidth=1.6];
+    mr -> ppi [color="#7B5BA6", dir=back];
+    {rank=same; ppi; mr;}
+    dt -> vt [color="#7B5BA6"];
+    at -> vt [color="#7B5BA6"];
+    ct -> vt [color="#7B5BA6"];
+    dk -> vt [color="#7B5BA6"];
+    {rank=same; dt; at; ct; dk;}
+    {rank=same; vt;}
+  }
+
+  dz -> rc [color="#D2691E"];
+  pz -> rc [color="#D2691E", constraint=false];
+  cand -> dt [color="#7B5BA6"];
+  cand -> at [color="#7B5BA6"];
+  cand -> ct [color="#7B5BA6"];
+  cand -> dk [color="#7B5BA6"];
+  tg -> ppi [color="#7B5BA6", style=dashed];
+  cand -> mr [color="#7B5BA6", style=dashed, constraint=false];
+}

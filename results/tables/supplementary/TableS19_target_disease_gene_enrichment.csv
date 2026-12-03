@@ -1,0 +1,9 @@
+metric,value
+n_candidate_targets,468
+n_candidate_targets_in_disease,40
+pct_candidate,8.54700854700855
+n_bg_targets,1219
+n_bg_targets_in_disease,100
+pct_bg,8.20344544708778
+enrichment_fold,1.04188034188034
+pvalue,0.403549366770937

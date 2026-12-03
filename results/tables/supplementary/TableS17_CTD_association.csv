@@ -1,0 +1,201 @@
+pert_iname,n_top100,n_cv_disease,n_therapeutic,has_therapeutic,tier
+resveratrol,69,172,30,TRUE,Therapeutic evidence (repurposing support)
+simvastatin,60,117,21,TRUE,Therapeutic evidence (repurposing support)
+atorvastatin,49,95,18,TRUE,Therapeutic evidence (repurposing support)
+curcumin,142,121,12,TRUE,Therapeutic evidence (repurposing support)
+pravastatin,47,69,10,TRUE,Therapeutic evidence (repurposing support)
+nitrendipine,44,22,8,TRUE,Therapeutic evidence (repurposing support)
+dexamethasone,68,180,6,TRUE,Therapeutic evidence (repurposing support)
+lovastatin,81,76,6,TRUE,Therapeutic evidence (repurposing support)
+estradiol,133,192,5,TRUE,Therapeutic evidence (repurposing support)
+sulforaphane,88,149,5,TRUE,Therapeutic evidence (repurposing support)
+sirolimus,205,97,5,TRUE,Therapeutic evidence (repurposing support)
+troglitazone,73,118,4,TRUE,Therapeutic evidence (repurposing support)
+progesterone,43,160,3,TRUE,Therapeutic evidence (repurposing support)
+genistein,119,142,3,TRUE,Therapeutic evidence (repurposing support)
+tamoxifen,70,132,3,TRUE,Therapeutic evidence (repurposing support)
+necrostatin-1,48,46,3,TRUE,Therapeutic evidence (repurposing support)
+tretinoin,80,191,2,TRUE,Therapeutic evidence (repurposing support)
+sorafenib,43,141,2,TRUE,Therapeutic evidence (repurposing support)
+vorinostat,568,119,2,TRUE,Therapeutic evidence (repurposing support)
+calcitriol,49,114,2,TRUE,Therapeutic evidence (repurposing support)
+perhexiline,48,16,2,TRUE,Therapeutic evidence (repurposing support)
+rilmenidine,64,6,2,TRUE,Therapeutic evidence (repurposing support)
+rotenone,59,167,1,TRUE,Therapeutic evidence (repurposing support)
+daunorubicin,73,102,1,TRUE,Therapeutic evidence (repurposing support)
+wortmannin,364,85,1,TRUE,Therapeutic evidence (repurposing support)
+gefitinib,53,83,1,TRUE,Therapeutic evidence (repurposing support)
+estriol,71,52,1,TRUE,Therapeutic evidence (repurposing support)
+parthenolide,69,52,1,TRUE,Therapeutic evidence (repurposing support)
+nilotinib,69,38,1,TRUE,Therapeutic evidence (repurposing support)
+zileuton,51,38,1,TRUE,Therapeutic evidence (repurposing support)
+naltrexone,68,27,1,TRUE,Therapeutic evidence (repurposing support)
+trifluoperazine,55,22,1,TRUE,Therapeutic evidence (repurposing support)
+doxorubicin,80,208,0,FALSE,Marker/mechanism only
+fulvestrant,108,124,0,FALSE,Marker/mechanism only
+entinostat,48,109,0,FALSE,Marker/mechanism only
+temozolomide,52,107,0,FALSE,Marker/mechanism only
+triptolide,43,86,0,FALSE,Marker/mechanism only
+thapsigargin,56,83,0,FALSE,Marker/mechanism only
+bucladesine,46,81,0,FALSE,Marker/mechanism only
+bortezomib,51,77,0,FALSE,Marker/mechanism only
+gemcitabine,69,72,0,FALSE,Marker/mechanism only
+geldanamycin,210,68,0,FALSE,Marker/mechanism only
+chloroquine,78,66,0,FALSE,Marker/mechanism only
+valdecoxib,45,63,0,FALSE,Marker/mechanism only
+rottlerin,43,61,0,FALSE,Marker/mechanism only
+camptothecin,61,56,0,FALSE,Marker/mechanism only
+isoliquiritigenin,73,52,0,FALSE,Marker/mechanism only
+erastin,84,51,0,FALSE,Marker/mechanism only
+bisindolylmaleimide,48,48,0,FALSE,Marker/mechanism only
+tanespimycin,60,45,0,FALSE,Marker/mechanism only
+olaparib,77,42,0,FALSE,Marker/mechanism only
+alvocidib,95,41,0,FALSE,Marker/mechanism only
+loperamide,42,41,0,FALSE,Marker/mechanism only
+fluvoxamine,56,40,0,FALSE,Marker/mechanism only
+vemurafenib,58,40,0,FALSE,Marker/mechanism only
+danazol,44,38,0,FALSE,Marker/mechanism only
+lenalidomide,62,38,0,FALSE,Marker/mechanism only
+emetine,48,37,0,FALSE,Marker/mechanism only
+equol,46,32,0,FALSE,Marker/mechanism only
+pevonedistat,46,32,0,FALSE,Marker/mechanism only
+7-nitroindazole,42,30,0,FALSE,Marker/mechanism only
+doxepin,42,30,0,FALSE,Marker/mechanism only
+enzalutamide,44,28,0,FALSE,Marker/mechanism only
+rucaparib,56,28,0,FALSE,Marker/mechanism only
+purmorphamine,42,24,0,FALSE,Marker/mechanism only
+veliparib,49,24,0,FALSE,Marker/mechanism only
+toremifene,42,22,0,FALSE,Marker/mechanism only
+importazole,44,19,0,FALSE,Marker/mechanism only
+thioridazine,69,19,0,FALSE,Marker/mechanism only
+teniposide,48,18,0,FALSE,Marker/mechanism only
+equilin,43,17,0,FALSE,Marker/mechanism only
+dienestrol,62,16,0,FALSE,Marker/mechanism only
+calpeptin,73,13,0,FALSE,Marker/mechanism only
+lonidamine,43,13,0,FALSE,Marker/mechanism only
+fluphenazine,43,12,0,FALSE,Marker/mechanism only
+phenothiazine,62,12,0,FALSE,Marker/mechanism only
+chaetocin,45,5,0,FALSE,Marker/mechanism only
+neratinib,61,5,0,FALSE,Marker/mechanism only
+dihydrexidine,51,3,0,FALSE,Marker/mechanism only
+promazine,44,3,0,FALSE,Marker/mechanism only
+tolazamide,83,3,0,FALSE,Marker/mechanism only
+tozasertib,87,2,0,FALSE,Marker/mechanism only
+10-DEBC,45,0,0,FALSE,No CV association
+15-delta-prostaglandin-j2,44,0,0,FALSE,No CV association
+4-iodo-6-phenylpyrimidine,43,0,0,FALSE,No CV association
+A-443644,114,0,0,FALSE,No CV association
+AG-14361,56,0,0,FALSE,No CV association
+AM-580,66,0,0,FALSE,No CV association
+ARP-101,63,0,0,FALSE,No CV association
+AS-605240,46,0,0,FALSE,No CV association
+AT-7519,60,0,0,FALSE,No CV association
+AT1-SHH-29,50,0,0,FALSE,No CV association
+AZD-8055,95,0,0,FALSE,No CV association
+BAX-channel-blocker,51,0,0,FALSE,No CV association
+BML-259,56,0,0,FALSE,No CV association
+BMS-191011,124,0,0,FALSE,No CV association
+BRD-A83255679,55,0,0,FALSE,No CV association
+BRD-A98248982,46,0,0,FALSE,No CV association
+BRD-K01737880,52,0,0,FALSE,No CV association
+BRD-K05649647,49,0,0,FALSE,No CV association
+BRD-K19826688,69,0,0,FALSE,No CV association
+BRD-K30064966,48,0,0,FALSE,No CV association
+BRD-K40758391,62,0,0,FALSE,No CV association
+BRD-K41087962,66,0,0,FALSE,No CV association
+BRD-K50776152,67,0,0,FALSE,No CV association
+BRD-K56477805,45,0,0,FALSE,No CV association
+BRD-K59019422,64,0,0,FALSE,No CV association
+BRD-K61053657,51,0,0,FALSE,No CV association
+BRD-K71726959,53,0,0,FALSE,No CV association
+BRD-K77432048,51,0,0,FALSE,No CV association
+BRD-K91338578,49,0,0,FALSE,No CV association
+BRD-K92317137,51,0,0,FALSE,No CV association
+BRD-K98948170,86,0,0,FALSE,No CV association
+CAY-10618,56,0,0,FALSE,No CV association
+CD-437,49,0,0,FALSE,No CV association
+CP-466722,46,0,0,FALSE,No CV association
+CT-200783,79,0,0,FALSE,No CV association
+CYT-997,75,0,0,FALSE,No CV association
+ERK-inhibitor-11E,44,0,0,FALSE,No CV association
+EX-527,53,0,0,FALSE,No CV association
+FGIN-1-27,77,0,0,FALSE,No CV association
+FK-866,49,0,0,FALSE,No CV association
+GDC-0941,52,0,0,FALSE,No CV association
+GMX-1778,43,0,0,FALSE,No CV association
+HG-5-113-01,72,0,0,FALSE,No CV association
+JNK-9L,81,0,0,FALSE,No CV association
+JZL-184,48,0,0,FALSE,No CV association
+L-690488,54,0,0,FALSE,No CV association
+LDN-193189,53,0,0,FALSE,No CV association
+LE-135,48,0,0,FALSE,No CV association
+LY-2183240,54,0,0,FALSE,No CV association
+LY-294002,137,0,0,FALSE,No CV association
+MK-1775,52,0,0,FALSE,No CV association
+MST-312,68,0,0,FALSE,No CV association
+MW-MITF24,72,0,0,FALSE,No CV association
+MW-SHH-61,55,0,0,FALSE,No CV association
+NSC-23766,51,0,0,FALSE,No CV association
+NSC-632839,52,0,0,FALSE,No CV association
+NVP-BEZ235,49,0,0,FALSE,No CV association
+OBAA,62,0,0,FALSE,No CV association
+PF-04217903,42,0,0,FALSE,No CV association
+PI-103,82,0,0,FALSE,No CV association
+PRL-3-inhibitor-I,69,0,0,FALSE,No CV association
+PTB1,57,0,0,FALSE,No CV association
+PX-12,46,0,0,FALSE,No CV association
+Ro-28-1675,51,0,0,FALSE,No CV association
+SB-216763,45,0,0,FALSE,No CV association
+SB-225002,51,0,0,FALSE,No CV association
+SID-26681509,47,0,0,FALSE,No CV association
+SKI-II,52,0,0,FALSE,No CV association
+SN-38,85,0,0,FALSE,No CV association
+STK-064652,47,0,0,FALSE,No CV association
+TH02453-036-P1,62,0,0,FALSE,No CV association
+TL-HRAS-61,46,0,0,FALSE,No CV association
+TPCA-1,46,0,0,FALSE,No CV association
+TWS-119,56,0,0,FALSE,No CV association
+WY-01-045,44,0,0,FALSE,No CV association
+WYE-125132,55,0,0,FALSE,No CV association
+XAV-939,48,0,0,FALSE,No CV association
+Y-27632,50,0,0,FALSE,No CV association
+YM-155,50,0,0,FALSE,No CV association
+ZM-447439,62,0,0,FALSE,No CV association
+ZSTK-474,59,0,0,FALSE,No CV association
+alda-1,61,0,0,FALSE,No CV association
+avicin-g,54,0,0,FALSE,No CV association
+chlorphenamine,46,0,0,FALSE,No CV association
+clomifene,59,0,0,FALSE,No CV association
+crotamiton,46,0,0,FALSE,No CV association
+cucurbitacin-i,45,0,0,FALSE,No CV association
+cyclosporin-a,65,0,0,FALSE,No CV association
+cytosporone-b,46,0,0,FALSE,No CV association
+endo-IWR-1,74,0,0,FALSE,No CV association
+fluoropyruvate,56,0,0,FALSE,No CV association
+fluspirilene,63,0,0,FALSE,No CV association
+forskolin,73,0,0,FALSE,No CV association
+glibenclamide,51,0,0,FALSE,No CV association
+hydroxyl,43,0,0,FALSE,No CV association
+isonicotinohydroxamic-acid,43,0,0,FALSE,No CV association
+linsitinib,51,0,0,FALSE,No CV association
+m-3M3FBS,44,0,0,FALSE,No CV association
+manumycin-a,72,0,0,FALSE,No CV association
+medrysone,59,0,0,FALSE,No CV association
+menadione,53,0,0,FALSE,No CV association
+mepacrine,55,0,0,FALSE,No CV association
+mycophenolic-acid,63,0,0,FALSE,No CV association
+nutlin-3,49,0,0,FALSE,No CV association
+pifithrin-mu,84,0,0,FALSE,No CV association
+prostaglandin-a1,47,0,0,FALSE,No CV association
+raloxifene,90,0,0,FALSE,No CV association
+selumetinib,83,0,0,FALSE,No CV association
+serdemetan,84,0,0,FALSE,No CV association
+sildenafil,50,0,0,FALSE,No CV association
+tert-butylhydroquinone,57,0,0,FALSE,No CV association
+thiazolopyrimidine,46,0,0,FALSE,No CV association
+tivozanib,47,0,0,FALSE,No CV association
+tosedostat,43,0,0,FALSE,No CV association
+trichostatin-a,360,0,0,FALSE,No CV association
+valproic-acid,59,0,0,FALSE,No CV association
+withaferin-a,52,0,0,FALSE,No CV association
+zebularine,49,0,0,FALSE,No CV association

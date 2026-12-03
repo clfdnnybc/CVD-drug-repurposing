@@ -1,0 +1,52 @@
+name: cvd-repurposing
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - r-base=4.5
+  # --- R ---
+  - r-data.table
+  - r-dplyr
+  - r-ggplot2
+  - r-ggrepel
+  - r-qvalue
+  - r-biomart
+  - r-clusterprofiler
+  - r-org.hs.eg.db
+  - r-igraph
+  - r-rsqlite
+  - r-dbi
+  - r-reticulate
+  - r-cmapr
+  - r-pheatmap
+  - r-complexheatmap
+  - r-circlize
+  - r-patchwork
+  # --- Python ---
+  - python=3.10
+  - numpy
+  - pandas
+  - h5py
+  - scipy
+  - scikit-learn
+  - requests
+  - openpyxl
+  - pymupdf
+  - rdkit
+  - meeko
+  - openbabel
+  - tqdm
+  # --- command line ---
+  - graphviz
+  - ghostscript
+  - poppler
+  - parallel
+  - sqlite
+
+# External binaries not on conda-forge (install manually, see data/README.md):
+#   MetaXcan   (SPrediXcan.py, SMutiXcan.py)
+#   summary-gwas-imputation  (gwas_parsing.py, gwas_summary_imputation.py)
+#   SMR v1.3.1
+#   MAGMA v1.10
+#   AutoDock Vina 1.2

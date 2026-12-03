@@ -1,0 +1,39 @@
+name	OpenGwas id	type	author	year	n_control	n_case	link
+GWAS1	finn-b-FG_PULMHEART	Pulmonary heart disease	NA	2021	214607	4185	https://opengwas.io/datasets/finn-b-FG_PULMHEART
+GWAS2	finn-b-I9_CHD	Major coronary heart disease event, wide definition	NA	2021	197780	21012	https://opengwas.io/datasets/finn-b-I9_CHD
+GWAS3	finn-b-I9_HYPTENSHD	Hypertensive Heart Disease	NA	2021	162837	3938	https://opengwas.io/datasets/finn-b-I9_HYPTENSHD
+GWAS4	finn-b-I9_HYPTENSHD_EXNONE	Hypertensive Heart Disease (no controls excluded)	NA	2021	214854	3938	https://opengwas.io/datasets/finn-b-I9_HYPTENSHD_EXNONE
+GWAS5	finn-b-I9_HYPTENSHR	Hypertensive heart and/or renal disease	NA	2021	162837	4363	https://opengwas.io/datasets/finn-b-I9_HYPTENSHR
+GWAS6	finn-b-I9_HYPTENSHR_EXNONE	Hypertensive heart and/or renal disease (no controls excluded)	NA	2021	214429	4363	https://opengwas.io/datasets/finn-b-I9_HYPTENSHR_EXNONE
+GWAS7	finn-b-I9_IHD	Ischaemic heart disease, wide definition	NA	2021	187152	31640	https://opengwas.io/datasets/finn-b-I9_IHD
+GWAS8	finn-b-I9_ISCHHEART	Ischemic heart diseases	NA	2021	187840	30952	https://opengwas.io/datasets/finn-b-I9_ISCHHEART
+GWAS9	finn-b-I9_PULMHEART	Pulmonary heart disease, diseases of pulmonary circulation	NA	2021	214228	4564	https://opengwas.io/datasets/finn-b-I9_PULMHEART
+GWAS10	finn-b-I9_RHEUFEV	Rheumatic fever incl heart disease	NA	2021	218219	573	https://opengwas.io/datasets/finn-b-I9_RHEUFEV
+GWAS11	finn-b-I9_SECONDRIGHT	Secondary right heart disease	NA	2021	214228	428	https://opengwas.io/datasets/finn-b-I9_SECONDRIGHT
+GWAS12	finn-b-I9_SECONDRIGHT_EXNONE	Secondary right heart disease (no controls excluded)	NA	2021	218364	428	https://opengwas.io/datasets/finn-b-I9_SECONDRIGHT_EXNONE
+GWAS13	finn-b-I9_VHD	Valvular heart disease including rheumatic fever	NA	2021	156711	38209	https://opengwas.io/datasets/finn-b-I9_VHD
+GWAS14	finn-b-I9_VHD_EXNONE	Valvular heart disease including rheumatic fever (no controls excluded)	NA	2021	180583	38209	https://opengwas.io/datasets/finn-b-I9_VHD_EXNONE
+GWAS15	ieu-a-6	Coronary heart disease	Peden et al.	2011	15062	15420	https://opengwas.io/datasets/ieu-a-6
+GWAS16	ieu-a-7	Coronary heart disease	Nikpay et al.	2015	123504	60801	https://opengwas.io/datasets/ieu-a-7
+GWAS17	ieu-a-8	Coronary heart disease	Schunkert H et al.	2011	64762	22233	https://opengwas.io/datasets/ieu-a-8
+GWAS18	ieu-a-9	Coronary heart disease	Deloukas et al.	2013	130681	63746	https://opengwas.io/datasets/ieu-a-9
+GWAS19	ukb-a-201	Illnesses of father: Heart disease	Neale et al.	2017	200852	97385	https://opengwas.io/datasets/ukb-a-201
+GWAS20	ukb-a-209	Illnesses of mother: Heart disease	Neale	2017	249541	62065	https://opengwas.io/datasets/ukb-a-209
+GWAS21	ukb-a-217	Illnesses of siblings: Heart disease	Neale	2017	235200	26382	https://opengwas.io/datasets/ukb-a-217
+GWAS22	ukb-a-534	main ICD10: I25 Chronic ischaemic heart disease	Neale et al.	2017	328444	8755	https://opengwas.io/datasets/ukb-a-534
+GWAS23	ukb-b-12477	Illnesses of mother: Heart disease	Ben Elsworth	2018	340620	85620	https://opengwas.io/datasets/ukb-b-12477
+GWAS24	ukb-b-14371	Illnesses of siblings: Heart disease	Ben Elsworth	2018	325684	37858	https://opengwas.io/datasets/ukb-b-14371
+GWAS25	ukb-b-16606	secondary ICD10: I25.8 Other forms of chronic ischaemic heart disease	Ben Elsworth et al.	2018	457272	5738	https://opengwas.io/datasets/ukb-b-16606
+GWAS26	ukb-b-1668	main ICD10: I25.1 Atherosclerotic heart disease	Ben Elsworth et al.	2018	450839	12171	https://opengwas.io/datasets/ukb-a-1668
+GWAS27	ukb-b-18408	Illnesses of father: Heart disease	Ben Elsworth et al.	2018	274237	133320	https://opengwas.io/datasets/ukb-b-18408
+GWAS28	ukb-b-2205	secondary ICD10: Z82.4 Family history of ischaemic heart disease and other diseases of the circulatory system	Ben Elsworth et al.	2018	453680	9330	https://opengwas.io/datasets/ukb-b-2205
+GWAS29	ukb-b-3983	main ICD10: I25.9 Chronic ischaemic heart disease, unspecified	Ben Elsworth et al.	2018	461815	1195	https://opengwas.io/datasets/ukb-b-3983
+GWAS30	ukb-b-7436	secondary ICD10: I25.1 Atherosclerotic heart disease	Ben Elsworth et al.	2018	457239	5771	https://opengwas.io/datasets/ukb-b-7436
+GWAS31	ukb-b-8184	secondary ICD10: I25.9 Chronic ischaemic heart disease, unspecified	Ben Elsworth et al.	2018	457149	5861	https://opengwas.io/datasets/ukb-b-8184
+GWAS32	ukb-d-I9_CHD	Major coronary heart disease event	Neale lab	2018	351037	10157	https://opengwas.io/datasets/ukb-d-I9_CHD
+GWAS33	ukb-d-I9_CHD_NOREV	Major coronary heart disease event excluding revascularizations	Neale lab	2018	351037	10157	https://opengwas.io/datasets/ukb-d-I9_CHD_NOREV
+GWAS34	ukb-d-I9_IHD	Ischaemic heart disease, wide definition	Neale lab	2018	340337	20857	https://opengwas.io/datasets/ukb-d-I9_IHD
+GWAS35	ukb-e-411_AFR	Ischemic Heart Disease	Pan-UKB team	2020	6224	400	https://opengwas.io/datasets/ukb-e-411_AFR
+GWAS36	ukb-e-411_CSA	Ischemic Heart Disease	Pan-UKB team	2020	7496	1374	https://opengwas.io/datasets/ukb-e-411_CSA
+GWAS37	ukb-e-I25_AFR	I25 Chronic ischaemic heart disease	Pan-UKB team	2020	6334	302	https://opengwas.io/datasets/ukb-e-I25_AFR
+GWAS38	ukb-e-I25_CSA	I25 Chronic ischaemic heart disease	Pan-UKB team	2020	7671	1205	https://opengwas.io/datasets/ukb-e-I25_CSA

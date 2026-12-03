@@ -1,0 +1,37 @@
+Gene,# tissues,Max |Z|,Tissues (rank)
+TRAPPC3,28,5.24,Adipose_Subcutaneous #32; Adipose_Visceral_Omentum #32; Adrenal_Gland #27; Artery_Coronary #26; Brain_Amygdala #17; Brain_Anterior_cingulate_cortex_BA24 #23; Brain_Caudate_basal_ganglia #22; Brain_Cerebellar_Hemisphere #16; Brain_Cortex #24; Brain_Frontal_Cortex_BA9 #32; Brain_Hippocampus #21; Brain_Putamen_basal_ganglia #21; Breast_Mammary_Tissue #30; Cells_Cultured_fibroblasts #29; Cells_EBV-transformed_lymphocytes #22; Esophagus_Mucosa #43; Liver #22; Lung #29; Minor_Salivary_Gland #23; Pancreas #20; Pituitary #20; Prostate #36; Skin_Not_Sun_Exposed_Suprapubic #31; Small_Intestine_Terminal_Ileum #20; Spleen #24; Thyroid #27; Uterus #26; Whole_Blood #22
+LINC01023,23,5.14,Adipose_Subcutaneous #41; Adipose_Visceral_Omentum #41; Adrenal_Gland #29; Artery_Coronary #35; Brain_Anterior_cingulate_cortex_BA24 #24; Brain_Caudate_basal_ganglia #21; Brain_Cerebellar_Hemisphere #15; Brain_Frontal_Cortex_BA9 #31; Brain_Hippocampus #19; Brain_Nucleus_accumbens_basal_ganglia #30; Brain_Substantia_nigra #41; Cells_EBV-transformed_lymphocytes #35; Colon_Sigmoid #27; Colon_Transverse #41; Esophagus_Gastroesophageal_Junction #30; Esophagus_Muscularis #40; Lung #27; Minor_Salivary_Gland #40; Nerve_Tibial #46; Pituitary #19; Small_Intestine_Terminal_Ileum #39; Testis #43; Uterus #25
+RP11-98D18.17,22,5.20,Brain_Amygdala #32; Brain_Anterior_cingulate_cortex_BA24 #39; Brain_Caudate_basal_ganglia #19; Brain_Cerebellar_Hemisphere #36; Brain_Cortex #38; Brain_Frontal_Cortex_BA9 #40; Brain_Hippocampus #32; Brain_Hypothalamus #34; Brain_Nucleus_accumbens_basal_ganglia #19; Brain_Putamen_basal_ganglia #37; Brain_Spinal_cord_cervical_c-1 #30; Colon_Sigmoid #33; Colon_Transverse #37; Esophagus_Muscularis #43; Minor_Salivary_Gland #37; Pancreas #32; Pituitary #24; Prostate #47; Small_Intestine_Terminal_Ileum #35; Spleen #35; Stomach #45; Testis #46
+SPRR2E,19,5.19,Artery_Aorta #49; Artery_Coronary #22; Brain_Amygdala #28; Brain_Anterior_cingulate_cortex_BA24 #35; Brain_Caudate_basal_ganglia #33; Brain_Cerebellar_Hemisphere #29; Brain_Cortex #23; Brain_Frontal_Cortex_BA9 #28; Colon_Transverse #31; Esophagus_Gastroesophageal_Junction #29; Esophagus_Mucosa #47; Heart_Atrial_Appendage #36; Liver #29; Lung #40; Minor_Salivary_Gland #34; Muscle_Skeletal #34; Skin_Not_Sun_Exposed_Suprapubic #43; Skin_Sun_Exposed_Lower_leg #50; Stomach #29
+IL20RB,15,4.76,Adrenal_Gland #45; Brain_Anterior_cingulate_cortex_BA24 #44; Brain_Cerebellar_Hemisphere #42; Brain_Cerebellum #38; Brain_Cortex #46; Brain_Hippocampus #37; Brain_Spinal_cord_cervical_c-1 #37; Cells_EBV-transformed_lymphocytes #32; Colon_Sigmoid #39; Ovary #36; Pancreas #34; Small_Intestine_Terminal_Ileum #42; Spleen #39; Uterus #48; Whole_Blood #40
+TMEM133,12,5.36,Adipose_Subcutaneous #28; Adipose_Visceral_Omentum #40; Artery_Tibial #41; Brain_Amygdala #13; Brain_Cortex #50; Brain_Nucleus_accumbens_basal_ganglia #33; Brain_Putamen_basal_ganglia #31; Brain_Substantia_nigra #30; Breast_Mammary_Tissue #45; Esophagus_Muscularis #39; Lung #37; Prostate #42
+RP11-1079K10.3,7,5.53,Brain_Amygdala #46; Brain_Frontal_Cortex_BA9 #19; Brain_Hypothalamus #50; Brain_Substantia_nigra #47; Prostate #25; Spleen #18; Whole_Blood #47
+RP11-77K12.9,6,5.20,Brain_Caudate_basal_ganglia #17; Brain_Cerebellar_Hemisphere #38; Muscle_Skeletal #45; Spleen #21; Uterus #24; Vagina #31
+RP11-540A21.2,6,4.82,Brain_Caudate_basal_ganglia #42; Brain_Putamen_basal_ganglia #36; Brain_Spinal_cord_cervical_c-1 #36; Esophagus_Gastroesophageal_Junction #44; Stomach #50; Testis #49
+CTD-2228A4.1,5,4.99,Brain_Cerebellum #26; Brain_Cortex #43; Brain_Hippocampus #34; Brain_Hypothalamus #26; Brain_Nucleus_accumbens_basal_ganglia #43
+RP11-110I1.14,4,4.72,Brain_Cerebellar_Hemisphere #49; Brain_Hippocampus #45; Brain_Substantia_nigra #36; Pituitary #47
+RP11-107N15.1,4,4.66,Brain_Hippocampus #49; Brain_Spinal_cord_cervical_c-1 #44; Brain_Substantia_nigra #43; Colon_Sigmoid #50
+SLC50A1,3,4.95,Brain_Cerebellar_Hemisphere #26; Esophagus_Muscularis #38; Skin_Sun_Exposed_Lower_leg #49
+C10orf142,2,4.86,Skin_Not_Sun_Exposed_Suprapubic #45; Testis #41
+ZNF789,2,4.71,Brain_Cerebellar_Hemisphere #45; Brain_Cerebellum #43
+LINC01277,2,4.69,Brain_Cerebellar_Hemisphere #46; Brain_Nucleus_accumbens_basal_ganglia #50
+CTB-31O20.2,2,4.68,Brain_Caudate_basal_ganglia #48; Cells_EBV-transformed_lymphocytes #41
+RP1-81D8.3,1,6.49,Liver #9
+LINC00840,1,6.06,Colon_Transverse #11
+RP11-667K14.3,1,5.00,Heart_Left_Ventricle #31
+RP11-834C11.6,1,4.93,Colon_Transverse #27
+STKLD1,1,4.91,Heart_Atrial_Appendage #37
+RP11-398J10.2,1,4.87,Nerve_Tibial #42
+POLR2E,1,4.83,Uterus #42
+GPANK1,1,4.82,Heart_Atrial_Appendage #42
+ZNF503-AS1,1,4.79,Brain_Substantia_nigra #34
+SYT15,1,4.76,Breast_Mammary_Tissue #49
+DDX39B,1,4.75,Brain_Anterior_cingulate_cortex_BA24 #46
+RP11-758H9.2,1,4.73,Heart_Left_Ventricle #47
+RP11-20J15.3,1,4.70,Adipose_Subcutaneous #49
+HCP5B,1,4.66,Brain_Cerebellum #49
+CTU1,1,4.66,Ovary #47
+SSPO,1,4.65,Vagina #41
+MAFTRR,1,4.64,Vagina #44
+ELP6,1,4.60,Cells_EBV-transformed_lymphocytes #50
+ZNF337,1,4.59,Kidney_Cortex #43

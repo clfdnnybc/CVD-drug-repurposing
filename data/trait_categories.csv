@@ -1,0 +1,39 @@
+name|simplified_type|original_type|category
+GWAS1|Pulmonary|Pulmonary heart disease|Cardiovascular
+GWAS2|CHD|Major coronary heart disease event, wide definition|Cardiovascular
+GWAS3|Hypertensive|Hypertensive Heart Disease|Cardiovascular
+GWAS4|Hypertensive (no excl)|Hypertensive Heart Disease (no controls excluded)|Cardiovascular
+GWAS5|Hypertensive renal|Hypertensive heart and/or renal disease|Cardiovascular
+GWAS6|Hypertensive renal (no excl)|Hypertensive heart and/or renal disease (no controls excluded)|Cardiovascular
+GWAS7|IHD|Ischaemic heart disease, wide definition|Cardiovascular
+GWAS8|Ischemic|Ischemic heart diseases|Cardiovascular
+GWAS9|Pulmonary circ|Pulmonary heart disease, diseases of pulmonary circulation|Cardiovascular
+GWAS10|Rheumatic|Rheumatic fever incl heart disease|Cardiovascular
+GWAS11|Secondary right|Secondary right heart disease|Cardiovascular
+GWAS12|Secondary right (no excl)|Secondary right heart disease (no controls excluded)|Cardiovascular
+GWAS13|Valvular|Valvular heart disease including rheumatic fever|Cardiovascular
+GWAS14|Valvular (no excl)|Valvular heart disease including rheumatic fever (no controls excluded)|Cardiovascular
+GWAS15|CHD (Peden)|Coronary heart disease|Cardiovascular
+GWAS16|CHD (Nikpay)|Coronary heart disease|Cardiovascular
+GWAS17|CHD (Schunkert)|Coronary heart disease|Cardiovascular
+GWAS18|CHD (Deloukas)|Coronary heart disease|Cardiovascular
+GWAS19|Father heart|Illnesses of father: Heart disease|Cardiovascular
+GWAS20|Mother heart|Illnesses of mother: Heart disease|Cardiovascular
+GWAS21|Sibling heart|Illnesses of siblings: Heart disease|Cardiovascular
+GWAS22|Chronic IHD|main ICD10: I25 Chronic ischaemic heart disease|Cardiovascular
+GWAS23|Mother heart (Ben)|Illnesses of mother: Heart disease|Cardiovascular
+GWAS24|Sibling heart (Ben)|Illnesses of siblings: Heart disease|Cardiovascular
+GWAS25|Other chronic IHD|secondary ICD10: I25.8 Other forms of chronic ischaemic heart disease|Cardiovascular
+GWAS26|Atherosclerotic|main ICD10: I25.1 Atherosclerotic heart disease|Cardiovascular
+GWAS27|Father heart (Ben)|Illnesses of father: Heart disease|Cardiovascular
+GWAS28|Family history|secondary ICD10: Z82.4 Family history of ischaemic heart disease and other diseases of the circulatory system|Cardiovascular
+GWAS29|Unspecified IHD|main ICD10: I25.9 Chronic ischaemic heart disease, unspecified|Cardiovascular
+GWAS30|Atherosclerotic (secondary)|secondary ICD10: I25.1 Atherosclerotic heart disease|Cardiovascular
+GWAS31|Unspecified IHD (secondary)|secondary ICD10: I25.9 Chronic ischaemic heart disease, unspecified|Cardiovascular
+GWAS32|CHD event|Major coronary heart disease event|Cardiovascular
+GWAS33|CHD event no revasc|Major coronary heart disease event excluding revascularizations|Cardiovascular
+GWAS34|IHD (wide)|Ischaemic heart disease, wide definition|Cardiovascular
+GWAS35|IHD (AFR)|Ischemic Heart Disease|Cardiovascular
+GWAS36|IHD (CSA)|Ischemic Heart Disease|Cardiovascular
+GWAS37|Chronic IHD (AFR)|I25 Chronic ischaemic heart disease|Cardiovascular
+GWAS38|Chronic IHD (CSA)|I25 Chronic ischaemic heart disease|Cardiovascular

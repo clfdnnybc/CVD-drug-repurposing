@@ -1,0 +1,12 @@
+compound,rank_all49,pct_all49,n_all49,rank_cv12,pct_cv12,n_cv12,rank_h5,pct_h5,n_h5
+vorinostat,1,0,568,1,0,184,1,0,89
+wortmannin,2,0,364,2,0,92,3,0.1,28
+sirolimus,5,0,205,6,0.1,39,78,1.9,8
+curcumin,6,0,142,11,0.2,26,15,0.4,14
+estradiol,8,0.1,133,8,0.1,35,12,0.3,15
+genistein,10,0.1,119,22,0.3,22,72,1.7,8
+sulforaphane,16,0.1,88,59,0.8,18,48,1.2,10
+lovastatin,26,0.2,81,35,0.5,20,83,2,8
+tretinoin,28,0.2,80,38,0.5,19,57,1.4,9
+daunorubicin,36,0.3,73,49,0.7,18,100,2.4,8
+troglitazone,37,0.3,73,108,1.5,15,31,0.7,11

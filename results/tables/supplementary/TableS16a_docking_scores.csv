@@ -1,0 +1,9 @@
+drug,target,affinity_kcal
+estradiol,ESR1,-8.82
+genistein,ESR1,-7.956
+vorinostat,HDAC2,-6.776
+sirolimus,FKBP12,-10.27
+lovastatin,HMGCR,-6.859
+troglitazone,PPARG,-9.819
+tretinoin,RARG,-9.337
+wortmannin,PIK3CG,-7.612
