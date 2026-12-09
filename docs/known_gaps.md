@@ -8,7 +8,10 @@ author decision before submission.
 
 ## A. Manuscript ↔ archived output discrepancies
 
-### A1. SMR gene count in artery tissue — **text says 9, data says 7**
+### A1. SMR gene count in artery tissue — **RESOLVED 2026-12-08**
+
+The manuscript now reads "seven in artery" and lists the seven genes, matching
+`TableS10_postGWAS_evidence.csv`. The original note is kept below for the record.
 
 | | Value |
 |---|---|
@@ -29,7 +32,11 @@ earlier SMR run and add them to Table S10.
 
 ---
 
-### A2. Re-docking RMSD for the two failures — **text and table disagree**
+### A2. Re-docking RMSD for the two failures — **RESOLVED 2026-12-08**
+
+The manuscript now reports the top-scoring-pose values (5.38 Å and 8.33 Å),
+matching `TableS16b_redocking_validation.csv`. The selection-on-outcome issue
+described below is no longer present in the text.
 
 | Target | Manuscript text | `TableS16b_redocking_validation.csv` |
 |---|---|---|
@@ -64,6 +71,36 @@ selection-bias objection. Option (i) is recommended.
 `|Z| > 3` (9,397 genes). The archived output (1.05×, P = 0.34) was therefore computed on the
 stricter high-confidence set. The comment has been aligned with the code and the discrepancy
 flagged in the script; whether Table S19 should be recomputed on `|Z| > 3` is an author decision.
+Table S19 is also never described in the Methods and never cited in the main text.
+
+---
+
+### A4. Cardiovascular indication status of the 11 candidates — **main text vs Table 3 vs Table S15**
+
+The main text says "seven of the 11 lacked any recorded cardiovascular indication", which is
+consistent with Table 3 (4 compounds carry one: sirolimus phase 3, genistein phase 2,
+lovastatin phase 4, estradiol phase 3).
+
+`TableS15_candidate_indications.csv` disagrees for two of them:
+
+| compound | Table 3 | Table S15 |
+|---|---|---|
+| sirolimus | CV indication, phase 3 | `has_cv = FALSE`, blank |
+| estradiol | CV indication, phase 3 | CV indication, phase 4 |
+
+Under Table S15 only 3 of the 11 carry a CV indication, which would make the count eight, not
+seven. **Author decision**: re-query ChEMBL for sirolimus and estradiol under one definition and
+regenerate both tables from the same query.
+
+---
+
+### A5. Figure 5C denominator
+
+The legend says "36 of 41 queried", the main text says "38 established cardiovascular drugs …
+thirty-six of the 38". Both numbers can be true (41 queried, 38 present in LINCS, 36 with a
+top-100 hit) but the legend omits the middle step. Suggested legend wording: "ranking percentile
+of the 36 established cardiovascular drugs with at least one top-100 occurrence, out of 41
+queried".
 
 
 ---

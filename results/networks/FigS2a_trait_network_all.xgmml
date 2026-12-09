@@ -1,0 +1,1010 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graph id="TraitNetwork_S2a_all38" label="TraitNetwork_S2a_all38" directed="0" xmlns="http://www.cs.rpi.edu/XGMML" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cy="http://www.cytoscape.org">
+  <att name="networkMetadata"><rdf:RDF><rdf:Description rdf:about="http://www.cytoscape.org/"/></rdf:RDF></att>
+  <node id="1" label="Atherosclerotic
+(secondary)">
+    <att name="name" value="Atherosclerotic (secondary)" type="string"/>
+    <att name="gwas_id" value="GWAS30" type="string"/>
+    <att name="degree" value="21" type="integer"/>
+    <att name="n_genes" value="42" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="0" type="integer"/>
+    <graphics x="1212.6" y="1560.0" w="317.0" h="110.0" type="round_rectangle" fill="#C83C37" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="2" label="CHD (Deloukas)">
+    <att name="name" value="CHD (Deloukas)" type="string"/>
+    <att name="gwas_id" value="GWAS18" type="string"/>
+    <att name="degree" value="19" type="integer"/>
+    <att name="n_genes" value="31" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="1" type="integer"/>
+    <graphics x="1212.6" y="1220.0" w="343.0" h="71.0" type="round_rectangle" fill="#CC4A3D" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="3" label="Chronic IHD">
+    <att name="name" value="Chronic IHD" type="string"/>
+    <att name="gwas_id" value="GWAS22" type="string"/>
+    <att name="degree" value="19" type="integer"/>
+    <att name="n_genes" value="96" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="1" type="integer"/>
+    <graphics x="1552.6" y="1560.0" w="270.0" h="71.0" type="round_rectangle" fill="#CC4A3D" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="4" label="Father heart">
+    <att name="name" value="Father heart" type="string"/>
+    <att name="gwas_id" value="GWAS19" type="string"/>
+    <att name="degree" value="18" type="integer"/>
+    <att name="n_genes" value="100" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="1" type="integer"/>
+    <graphics x="1212.6" y="1900.0" w="269.0" h="71.0" type="round_rectangle" fill="#CE5140" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="5" label="Atherosclerotic">
+    <att name="name" value="Atherosclerotic" type="string"/>
+    <att name="gwas_id" value="GWAS26" type="string"/>
+    <att name="degree" value="17" type="integer"/>
+    <att name="n_genes" value="151" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="1" type="integer"/>
+    <graphics x="872.6" y="1560.0" w="317.0" h="71.0" type="round_rectangle" fill="#D15944" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="6" label="CHD (Schunkert)">
+    <att name="name" value="CHD (Schunkert)" type="string"/>
+    <att name="gwas_id" value="GWAS17" type="string"/>
+    <att name="degree" value="16" type="integer"/>
+    <att name="n_genes" value="80" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="1212.6" y="880.0" w="357.0" h="71.0" type="round_rectangle" fill="#D36047" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="7" label="CHD event">
+    <att name="name" value="CHD event" type="string"/>
+    <att name="gwas_id" value="GWAS32" type="string"/>
+    <att name="degree" value="16" type="integer"/>
+    <att name="n_genes" value="103" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="1649.7" y="1039.1" w="245.0" h="71.0" type="round_rectangle" fill="#D36047" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="8" label="CHD event no
+revasc">
+    <att name="name" value="CHD event no revasc" type="string"/>
+    <att name="gwas_id" value="GWAS33" type="string"/>
+    <att name="degree" value="16" type="integer"/>
+    <att name="n_genes" value="103" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="1882.2" y="1441.9" w="301.0" h="110.0" type="round_rectangle" fill="#D36047" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="9" label="CHD (Nikpay)">
+    <att name="name" value="CHD (Nikpay)" type="string"/>
+    <att name="gwas_id" value="GWAS16" type="string"/>
+    <att name="degree" value="14" type="integer"/>
+    <att name="n_genes" value="227" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="1801.5" y="1900.0" w="297.0" h="71.0" type="round_rectangle" fill="#D76E4D" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="10" label="CHD">
+    <att name="name" value="CHD" type="string"/>
+    <att name="gwas_id" value="GWAS2" type="string"/>
+    <att name="degree" value="14" type="integer"/>
+    <att name="n_genes" value="139" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="1445.1" y="2199.0" w="139.0" h="71.0" type="round_rectangle" fill="#D76E4D" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="11" label="Father heart (Ben)">
+    <att name="name" value="Father heart (Ben)" type="string"/>
+    <att name="gwas_id" value="GWAS27" type="string"/>
+    <att name="degree" value="14" type="integer"/>
+    <att name="n_genes" value="186" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="980.0" y="2199.0" w="378.0" h="71.0" type="round_rectangle" fill="#D76E4D" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="12" label="IHD">
+    <att name="name" value="IHD" type="string"/>
+    <att name="gwas_id" value="GWAS7" type="string"/>
+    <att name="degree" value="14" type="integer"/>
+    <att name="n_genes" value="191" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="623.7" y="1900.0" w="121.0" h="71.0" type="round_rectangle" fill="#D76E4D" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="13" label="Ischemic">
+    <att name="name" value="Ischemic" type="string"/>
+    <att name="gwas_id" value="GWAS8" type="string"/>
+    <att name="degree" value="14" type="integer"/>
+    <att name="n_genes" value="167" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="542.9" y="1441.9" w="210.0" h="71.0" type="round_rectangle" fill="#D76E4D" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="14" label="IHD (wide)">
+    <att name="name" value="IHD (wide)" type="string"/>
+    <att name="gwas_id" value="GWAS34" type="string"/>
+    <att name="degree" value="13" type="integer"/>
+    <att name="n_genes" value="213" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="2" type="integer"/>
+    <graphics x="775.5" y="1039.1" w="241.0" h="71.0" type="round_rectangle" fill="#DA7651" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="15" label="Mother heart (Ben)">
+    <att name="name" value="Mother heart (Ben)" type="string"/>
+    <att name="gwas_id" value="GWAS23" type="string"/>
+    <att name="degree" value="11" type="integer"/>
+    <att name="n_genes" value="70" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="1212.6" y="540.0" w="389.0" h="71.0" type="round_rectangle" fill="#DE8457" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="16" label="Sibling heart
+(Ben)">
+    <att name="name" value="Sibling heart (Ben)" type="string"/>
+    <att name="gwas_id" value="GWAS24" type="string"/>
+    <att name="degree" value="10" type="integer"/>
+    <att name="n_genes" value="76" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="1686.6" y="656.8" w="275.0" h="110.0" type="round_rectangle" fill="#E08B5A" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="17" label="Family history">
+    <att name="name" value="Family history" type="string"/>
+    <att name="gwas_id" value="GWAS28" type="string"/>
+    <att name="degree" value="10" type="integer"/>
+    <att name="n_genes" value="35" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="2052.0" y="980.6" w="298.0" h="71.0" type="round_rectangle" fill="#E08B5A" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="18" label="Other chronic IHD">
+    <att name="name" value="Other chronic IHD" type="string"/>
+    <att name="gwas_id" value="GWAS25" type="string"/>
+    <att name="degree" value="9" type="integer"/>
+    <att name="n_genes" value="30" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="2225.1" y="1437.1" w="372.0" h="71.0" type="round_rectangle" fill="#E3935E" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="19" label="Mother heart">
+    <att name="name" value="Mother heart" type="string"/>
+    <att name="gwas_id" value="GWAS20" type="string"/>
+    <att name="degree" value="6" type="integer"/>
+    <att name="n_genes" value="32" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="2166.3" y="1921.7" w="280.0" h="71.0" type="round_rectangle" fill="#E9A867" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="20" label="CHD (Peden)">
+    <att name="name" value="CHD (Peden)" type="string"/>
+    <att name="gwas_id" value="GWAS15" type="string"/>
+    <att name="degree" value="5" type="integer"/>
+    <att name="n_genes" value="22" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="1888.9" y="2323.5" w="290.0" h="71.0" type="round_rectangle" fill="#ECB06B" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="21" label="Sibling heart">
+    <att name="name" value="Sibling heart" type="string"/>
+    <att name="gwas_id" value="GWAS21" type="string"/>
+    <att name="degree" value="5" type="integer"/>
+    <att name="n_genes" value="28" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="1456.7" y="2550.4" w="275.0" h="71.0" type="round_rectangle" fill="#ECB06B" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="22" label="Unspecified IHD
+(secondary)">
+    <att name="name" value="Unspecified IHD (secondary)" type="string"/>
+    <att name="gwas_id" value="GWAS31" type="string"/>
+    <att name="degree" value="5" type="integer"/>
+    <att name="n_genes" value="33" type="integer"/>
+    <att name="component" value="1" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="968.5" y="2550.4" w="341.0" h="110.0" type="round_rectangle" fill="#ECB06B" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="23" label="Hypertensive">
+    <att name="name" value="Hypertensive" type="string"/>
+    <att name="gwas_id" value="GWAS3" type="string"/>
+    <att name="degree" value="2" type="integer"/>
+    <att name="n_genes" value="15" type="integer"/>
+    <att name="component" value="2" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="536.2" y="2323.5" w="286.0" h="71.0" type="round_rectangle" fill="#F2C574" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="24" label="Hypertensive renal">
+    <att name="name" value="Hypertensive renal" type="string"/>
+    <att name="gwas_id" value="GWAS5" type="string"/>
+    <att name="degree" value="2" type="integer"/>
+    <att name="n_genes" value="20" type="integer"/>
+    <att name="component" value="2" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="258.8" y="1921.7" w="386.0" h="71.0" type="round_rectangle" fill="#F2C574" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="25" label="Hypertensive renal
+(no excl)">
+    <att name="name" value="Hypertensive renal (no excl)" type="string"/>
+    <att name="gwas_id" value="GWAS6" type="string"/>
+    <att name="degree" value="2" type="integer"/>
+    <att name="n_genes" value="11" type="integer"/>
+    <att name="component" value="2" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="200.0" y="1437.1" w="386.0" h="110.0" type="round_rectangle" fill="#F2C574" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="26" label="Pulmonary">
+    <att name="name" value="Pulmonary" type="string"/>
+    <att name="gwas_id" value="GWAS1" type="string"/>
+    <att name="degree" value="1" type="integer"/>
+    <att name="n_genes" value="37" type="integer"/>
+    <att name="component" value="4" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="373.1" y="980.6" w="244.0" h="71.0" type="round_rectangle" fill="#F5CD78" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="27" label="Valvular">
+    <att name="name" value="Valvular" type="string"/>
+    <att name="gwas_id" value="GWAS13" type="string"/>
+    <att name="degree" value="1" type="integer"/>
+    <att name="n_genes" value="26" type="integer"/>
+    <att name="component" value="3" type="integer"/>
+    <att name="ring" value="3" type="integer"/>
+    <graphics x="738.5" y="656.8" w="194.0" h="71.0" type="round_rectangle" fill="#F5CD78" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="28" label="Valvular (no excl)">
+    <att name="name" value="Valvular (no excl)" type="string"/>
+    <att name="gwas_id" value="GWAS14" type="string"/>
+    <att name="degree" value="1" type="integer"/>
+    <att name="n_genes" value="19" type="integer"/>
+    <att name="component" value="3" type="integer"/>
+    <att name="ring" value="4" type="integer"/>
+    <graphics x="1212.6" y="200.0" w="357.0" h="71.0" type="round_rectangle" fill="#F5CD78" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <node id="29" label="Pulmonary circ">
+    <att name="name" value="Pulmonary circ" type="string"/>
+    <att name="gwas_id" value="GWAS9" type="string"/>
+    <att name="degree" value="1" type="integer"/>
+    <att name="n_genes" value="34" type="integer"/>
+    <att name="component" value="4" type="integer"/>
+    <att name="ring" value="4" type="integer"/>
+    <graphics x="1212.6" y="2920.0" w="318.0" h="71.0" type="round_rectangle" fill="#F5CD78" outline="#4D4D4D" width="1.0"/>
+  </node>
+  <edge id="e1" label="0.406" source="27" target="28">
+    <att name="weight" value="0.4062" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e2" label="0.146" source="20" target="6">
+    <att name="weight" value="0.1461" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e3" label="0.223" source="9" target="6">
+    <att name="weight" value="0.2231" type="real"/>
+    <att name="shared_genes" value="56" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e4" label="0.178" source="20" target="2">
+    <att name="weight" value="0.1778" type="real"/>
+    <att name="shared_genes" value="8" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e5" label="0.132" source="9" target="2">
+    <att name="weight" value="0.1316" type="real"/>
+    <att name="shared_genes" value="30" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e6" label="0.306" source="6" target="2">
+    <att name="weight" value="0.3059" type="real"/>
+    <att name="shared_genes" value="26" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e7" label="0.198" source="9" target="4">
+    <att name="weight" value="0.1978" type="real"/>
+    <att name="shared_genes" value="54" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e8" label="0.268" source="6" target="4">
+    <att name="weight" value="0.2676" type="real"/>
+    <att name="shared_genes" value="38" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e9" label="0.248" source="2" target="4">
+    <att name="weight" value="0.2476" type="real"/>
+    <att name="shared_genes" value="26" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e10" label="0.216" source="9" target="10">
+    <att name="weight" value="0.2159" type="real"/>
+    <att name="shared_genes" value="65" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e11" label="0.210" source="6" target="10">
+    <att name="weight" value="0.2099" type="real"/>
+    <att name="shared_genes" value="38" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e12" label="0.149" source="2" target="10">
+    <att name="weight" value="0.1486" type="real"/>
+    <att name="shared_genes" value="22" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e13" label="0.207" source="4" target="10">
+    <att name="weight" value="0.2071" type="real"/>
+    <att name="shared_genes" value="41" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e14" label="0.120" source="6" target="19">
+    <att name="weight" value="0.1200" type="real"/>
+    <att name="shared_genes" value="12" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e15" label="0.189" source="2" target="19">
+    <att name="weight" value="0.1887" type="real"/>
+    <att name="shared_genes" value="10" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e16" label="0.109" source="4" target="19">
+    <att name="weight" value="0.1092" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e17" label="0.201" source="9" target="3">
+    <att name="weight" value="0.2007" type="real"/>
+    <att name="shared_genes" value="54" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e18" label="0.231" source="6" target="3">
+    <att name="weight" value="0.2308" type="real"/>
+    <att name="shared_genes" value="33" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e19" label="0.210" source="2" target="3">
+    <att name="weight" value="0.2095" type="real"/>
+    <att name="shared_genes" value="22" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e20" label="0.289" source="4" target="3">
+    <att name="weight" value="0.2895" type="real"/>
+    <att name="shared_genes" value="44" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e21" label="0.205" source="10" target="3">
+    <att name="weight" value="0.2051" type="real"/>
+    <att name="shared_genes" value="40" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e22" label="0.113" source="19" target="3">
+    <att name="weight" value="0.1130" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e23" label="0.100" source="9" target="15">
+    <att name="weight" value="0.1000" type="real"/>
+    <att name="shared_genes" value="27" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e24" label="0.136" source="6" target="15">
+    <att name="weight" value="0.1364" type="real"/>
+    <att name="shared_genes" value="18" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e25" label="0.161" source="2" target="15">
+    <att name="weight" value="0.1609" type="real"/>
+    <att name="shared_genes" value="14" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e26" label="0.149" source="4" target="15">
+    <att name="weight" value="0.1486" type="real"/>
+    <att name="shared_genes" value="22" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e27" label="0.244" source="19" target="15">
+    <att name="weight" value="0.2439" type="real"/>
+    <att name="shared_genes" value="20" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e28" label="0.101" source="21" target="15">
+    <att name="weight" value="0.1011" type="real"/>
+    <att name="shared_genes" value="9" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e29" label="0.153" source="3" target="15">
+    <att name="weight" value="0.1528" type="real"/>
+    <att name="shared_genes" value="22" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e30" label="0.103" source="2" target="16">
+    <att name="weight" value="0.1031" type="real"/>
+    <att name="shared_genes" value="10" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e31" label="0.114" source="4" target="16">
+    <att name="weight" value="0.1139" type="real"/>
+    <att name="shared_genes" value="18" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e32" label="0.103" source="10" target="16">
+    <att name="weight" value="0.1026" type="real"/>
+    <att name="shared_genes" value="20" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e33" label="0.143" source="21" target="16">
+    <att name="weight" value="0.1429" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e34" label="0.132" source="3" target="16">
+    <att name="weight" value="0.1316" type="real"/>
+    <att name="shared_genes" value="20" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e35" label="0.132" source="15" target="16">
+    <att name="weight" value="0.1318" type="real"/>
+    <att name="shared_genes" value="17" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e36" label="0.106" source="20" target="18">
+    <att name="weight" value="0.1064" type="real"/>
+    <att name="shared_genes" value="5" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e37" label="0.151" source="2" target="18">
+    <att name="weight" value="0.1509" type="real"/>
+    <att name="shared_genes" value="8" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e38" label="0.121" source="4" target="18">
+    <att name="weight" value="0.1207" type="real"/>
+    <att name="shared_genes" value="14" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e39" label="0.137" source="21" target="18">
+    <att name="weight" value="0.1373" type="real"/>
+    <att name="shared_genes" value="7" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e40" label="0.145" source="3" target="18">
+    <att name="weight" value="0.1455" type="real"/>
+    <att name="shared_genes" value="16" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e41" label="0.260" source="9" target="5">
+    <att name="weight" value="0.2600" type="real"/>
+    <att name="shared_genes" value="78" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e42" label="0.197" source="6" target="5">
+    <att name="weight" value="0.1969" type="real"/>
+    <att name="shared_genes" value="38" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e43" label="0.152" source="2" target="5">
+    <att name="weight" value="0.1519" type="real"/>
+    <att name="shared_genes" value="24" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e44" label="0.274" source="4" target="5">
+    <att name="weight" value="0.2741" type="real"/>
+    <att name="shared_genes" value="54" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e45" label="0.218" source="10" target="5">
+    <att name="weight" value="0.2185" type="real"/>
+    <att name="shared_genes" value="52" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e46" label="0.420" source="3" target="5">
+    <att name="weight" value="0.4195" type="real"/>
+    <att name="shared_genes" value="73" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e47" label="0.122" source="15" target="5">
+    <att name="weight" value="0.1218" type="real"/>
+    <att name="shared_genes" value="24" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e48" label="0.124" source="16" target="5">
+    <att name="weight" value="0.1238" type="real"/>
+    <att name="shared_genes" value="25" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e49" label="0.244" source="9" target="11">
+    <att name="weight" value="0.2440" type="real"/>
+    <att name="shared_genes" value="81" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e50" label="0.226" source="6" target="11">
+    <att name="weight" value="0.2258" type="real"/>
+    <att name="shared_genes" value="49" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e51" label="0.142" source="2" target="11">
+    <att name="weight" value="0.1421" type="real"/>
+    <att name="shared_genes" value="27" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e52" label="0.343" source="4" target="11">
+    <att name="weight" value="0.3427" type="real"/>
+    <att name="shared_genes" value="73" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e53" label="0.208" source="10" target="11">
+    <att name="weight" value="0.2082" type="real"/>
+    <att name="shared_genes" value="56" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e54" label="0.226" source="3" target="11">
+    <att name="weight" value="0.2261" type="real"/>
+    <att name="shared_genes" value="52" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e55" label="0.113" source="15" target="11">
+    <att name="weight" value="0.1130" type="real"/>
+    <att name="shared_genes" value="26" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e56" label="0.248" source="5" target="11">
+    <att name="weight" value="0.2481" type="real"/>
+    <att name="shared_genes" value="67" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e57" label="0.118" source="20" target="17">
+    <att name="weight" value="0.1176" type="real"/>
+    <att name="shared_genes" value="6" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e58" label="0.158" source="2" target="17">
+    <att name="weight" value="0.1579" type="real"/>
+    <att name="shared_genes" value="9" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e59" label="0.125" source="4" target="17">
+    <att name="weight" value="0.1250" type="real"/>
+    <att name="shared_genes" value="15" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e60" label="0.145" source="21" target="17">
+    <att name="weight" value="0.1455" type="real"/>
+    <att name="shared_genes" value="8" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e61" label="0.110" source="3" target="17">
+    <att name="weight" value="0.1102" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e62" label="0.204" source="18" target="17">
+    <att name="weight" value="0.2037" type="real"/>
+    <att name="shared_genes" value="11" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e63" label="0.107" source="5" target="17">
+    <att name="weight" value="0.1071" type="real"/>
+    <att name="shared_genes" value="18" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e64" label="0.123" source="20" target="1">
+    <att name="weight" value="0.1228" type="real"/>
+    <att name="shared_genes" value="7" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e65" label="0.135" source="9" target="1">
+    <att name="weight" value="0.1350" type="real"/>
+    <att name="shared_genes" value="32" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e66" label="0.173" source="6" target="1">
+    <att name="weight" value="0.1731" type="real"/>
+    <att name="shared_genes" value="18" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e67" label="0.197" source="2" target="1">
+    <att name="weight" value="0.1967" type="real"/>
+    <att name="shared_genes" value="12" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e68" label="0.193" source="4" target="1">
+    <att name="weight" value="0.1933" type="real"/>
+    <att name="shared_genes" value="23" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e69" label="0.168" source="10" target="1">
+    <att name="weight" value="0.1677" type="real"/>
+    <att name="shared_genes" value="26" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e70" label="0.138" source="19" target="1">
+    <att name="weight" value="0.1385" type="real"/>
+    <att name="shared_genes" value="9" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e71" label="0.111" source="21" target="1">
+    <att name="weight" value="0.1111" type="real"/>
+    <att name="shared_genes" value="7" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e72" label="0.221" source="3" target="1">
+    <att name="weight" value="0.2212" type="real"/>
+    <att name="shared_genes" value="25" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e73" label="0.131" source="15" target="1">
+    <att name="weight" value="0.1313" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e74" label="0.168" source="16" target="1">
+    <att name="weight" value="0.1683" type="real"/>
+    <att name="shared_genes" value="17" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e75" label="0.200" source="18" target="1">
+    <att name="weight" value="0.2000" type="real"/>
+    <att name="shared_genes" value="12" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e76" label="0.191" source="5" target="1">
+    <att name="weight" value="0.1914" type="real"/>
+    <att name="shared_genes" value="31" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e77" label="0.129" source="11" target="1">
+    <att name="weight" value="0.1287" type="real"/>
+    <att name="shared_genes" value="26" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e78" label="0.167" source="17" target="1">
+    <att name="weight" value="0.1667" type="real"/>
+    <att name="shared_genes" value="11" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e79" label="0.152" source="3" target="22">
+    <att name="weight" value="0.1518" type="real"/>
+    <att name="shared_genes" value="17" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e80" label="0.129" source="5" target="22">
+    <att name="weight" value="0.1288" type="real"/>
+    <att name="shared_genes" value="21" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e81" label="0.136" source="1" target="22">
+    <att name="weight" value="0.1364" type="real"/>
+    <att name="shared_genes" value="9" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e82" label="0.209" source="9" target="7">
+    <att name="weight" value="0.2088" type="real"/>
+    <att name="shared_genes" value="57" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e83" label="0.196" source="6" target="7">
+    <att name="weight" value="0.1961" type="real"/>
+    <att name="shared_genes" value="30" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e84" label="0.145" source="2" target="7">
+    <att name="weight" value="0.1453" type="real"/>
+    <att name="shared_genes" value="17" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e85" label="0.201" source="4" target="7">
+    <att name="weight" value="0.2012" type="real"/>
+    <att name="shared_genes" value="34" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e86" label="0.180" source="10" target="7">
+    <att name="weight" value="0.1805" type="real"/>
+    <att name="shared_genes" value="37" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e87" label="0.236" source="3" target="7">
+    <att name="weight" value="0.2360" type="real"/>
+    <att name="shared_genes" value="38" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e88" label="0.147" source="18" target="7">
+    <att name="weight" value="0.1466" type="real"/>
+    <att name="shared_genes" value="17" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e89" label="0.227" source="5" target="7">
+    <att name="weight" value="0.2271" type="real"/>
+    <att name="shared_genes" value="47" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e90" label="0.194" source="11" target="7">
+    <att name="weight" value="0.1942" type="real"/>
+    <att name="shared_genes" value="47" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e91" label="0.122" source="17" target="7">
+    <att name="weight" value="0.1220" type="real"/>
+    <att name="shared_genes" value="15" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e92" label="0.198" source="1" target="7">
+    <att name="weight" value="0.1983" type="real"/>
+    <att name="shared_genes" value="24" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e93" label="0.106" source="22" target="7">
+    <att name="weight" value="0.1057" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e94" label="0.209" source="9" target="8">
+    <att name="weight" value="0.2088" type="real"/>
+    <att name="shared_genes" value="57" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e95" label="0.196" source="6" target="8">
+    <att name="weight" value="0.1961" type="real"/>
+    <att name="shared_genes" value="30" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e96" label="0.145" source="2" target="8">
+    <att name="weight" value="0.1453" type="real"/>
+    <att name="shared_genes" value="17" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e97" label="0.201" source="4" target="8">
+    <att name="weight" value="0.2012" type="real"/>
+    <att name="shared_genes" value="34" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e98" label="0.180" source="10" target="8">
+    <att name="weight" value="0.1805" type="real"/>
+    <att name="shared_genes" value="37" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e99" label="0.236" source="3" target="8">
+    <att name="weight" value="0.2360" type="real"/>
+    <att name="shared_genes" value="38" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e100" label="0.147" source="18" target="8">
+    <att name="weight" value="0.1466" type="real"/>
+    <att name="shared_genes" value="17" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e101" label="0.227" source="5" target="8">
+    <att name="weight" value="0.2271" type="real"/>
+    <att name="shared_genes" value="47" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e102" label="0.194" source="11" target="8">
+    <att name="weight" value="0.1942" type="real"/>
+    <att name="shared_genes" value="47" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e103" label="0.122" source="17" target="8">
+    <att name="weight" value="0.1220" type="real"/>
+    <att name="shared_genes" value="15" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e104" label="0.198" source="1" target="8">
+    <att name="weight" value="0.1983" type="real"/>
+    <att name="shared_genes" value="24" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e105" label="0.106" source="22" target="8">
+    <att name="weight" value="0.1057" type="real"/>
+    <att name="shared_genes" value="13" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e106" label="1.000" source="7" target="8">
+    <att name="weight" value="1.0000" type="real"/>
+    <att name="shared_genes" value="103" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e107" label="0.275" source="9" target="14">
+    <att name="weight" value="0.2754" type="real"/>
+    <att name="shared_genes" value="95" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e108" label="0.206" source="6" target="14">
+    <att name="weight" value="0.2058" type="real"/>
+    <att name="shared_genes" value="50" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e109" label="0.109" source="2" target="14">
+    <att name="weight" value="0.1091" type="real"/>
+    <att name="shared_genes" value="24" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e110" label="0.213" source="4" target="14">
+    <att name="weight" value="0.2132" type="real"/>
+    <att name="shared_genes" value="55" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e111" label="0.226" source="10" target="14">
+    <att name="weight" value="0.2265" type="real"/>
+    <att name="shared_genes" value="65" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e112" label="0.315" source="3" target="14">
+    <att name="weight" value="0.3149" type="real"/>
+    <att name="shared_genes" value="74" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e113" label="0.363" source="5" target="14">
+    <att name="weight" value="0.3633" type="real"/>
+    <att name="shared_genes" value="97" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e114" label="0.251" source="11" target="14">
+    <att name="weight" value="0.2508" type="real"/>
+    <att name="shared_genes" value="80" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e115" label="0.123" source="1" target="14">
+    <att name="weight" value="0.1233" type="real"/>
+    <att name="shared_genes" value="28" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e116" label="0.269" source="7" target="14">
+    <att name="weight" value="0.2691" type="real"/>
+    <att name="shared_genes" value="67" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e117" label="0.269" source="8" target="14">
+    <att name="weight" value="0.2691" type="real"/>
+    <att name="shared_genes" value="67" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e118" label="0.346" source="23" target="24">
+    <att name="weight" value="0.3462" type="real"/>
+    <att name="shared_genes" value="9" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e119" label="0.130" source="23" target="25">
+    <att name="weight" value="0.1304" type="real"/>
+    <att name="shared_genes" value="3" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e120" label="0.476" source="24" target="25">
+    <att name="weight" value="0.4762" type="real"/>
+    <att name="shared_genes" value="10" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e121" label="0.194" source="9" target="12">
+    <att name="weight" value="0.1943" type="real"/>
+    <att name="shared_genes" value="68" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e122" label="0.189" source="6" target="12">
+    <att name="weight" value="0.1886" type="real"/>
+    <att name="shared_genes" value="43" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e123" label="0.133" source="2" target="12">
+    <att name="weight" value="0.1327" type="real"/>
+    <att name="shared_genes" value="26" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e124" label="0.173" source="4" target="12">
+    <att name="weight" value="0.1734" type="real"/>
+    <att name="shared_genes" value="43" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e125" label="0.410" source="10" target="12">
+    <att name="weight" value="0.4103" type="real"/>
+    <att name="shared_genes" value="96" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e126" label="0.181" source="3" target="12">
+    <att name="weight" value="0.1811" type="real"/>
+    <att name="shared_genes" value="44" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e127" label="0.108" source="16" target="12">
+    <att name="weight" value="0.1079" type="real"/>
+    <att name="shared_genes" value="26" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e128" label="0.192" source="5" target="12">
+    <att name="weight" value="0.1916" type="real"/>
+    <att name="shared_genes" value="55" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e129" label="0.204" source="11" target="12">
+    <att name="weight" value="0.2045" type="real"/>
+    <att name="shared_genes" value="64" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e130" label="0.115" source="1" target="12">
+    <att name="weight" value="0.1148" type="real"/>
+    <att name="shared_genes" value="24" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e131" label="0.162" source="7" target="12">
+    <att name="weight" value="0.1621" type="real"/>
+    <att name="shared_genes" value="41" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e132" label="0.162" source="8" target="12">
+    <att name="weight" value="0.1621" type="real"/>
+    <att name="shared_genes" value="41" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e133" label="0.199" source="14" target="12">
+    <att name="weight" value="0.1988" type="real"/>
+    <att name="shared_genes" value="67" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e134" label="0.201" source="9" target="13">
+    <att name="weight" value="0.2012" type="real"/>
+    <att name="shared_genes" value="66" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e135" label="0.182" source="6" target="13">
+    <att name="weight" value="0.1818" type="real"/>
+    <att name="shared_genes" value="38" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e136" label="0.138" source="2" target="13">
+    <att name="weight" value="0.1379" type="real"/>
+    <att name="shared_genes" value="24" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e137" label="0.166" source="4" target="13">
+    <att name="weight" value="0.1659" type="real"/>
+    <att name="shared_genes" value="38" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e138" label="0.430" source="10" target="13">
+    <att name="weight" value="0.4299" type="real"/>
+    <att name="shared_genes" value="92" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e139" label="0.174" source="3" target="13">
+    <att name="weight" value="0.1741" type="real"/>
+    <att name="shared_genes" value="39" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e140" label="0.115" source="16" target="13">
+    <att name="weight" value="0.1147" type="real"/>
+    <att name="shared_genes" value="25" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e141" label="0.195" source="5" target="13">
+    <att name="weight" value="0.1955" type="real"/>
+    <att name="shared_genes" value="52" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e142" label="0.205" source="11" target="13">
+    <att name="weight" value="0.2048" type="real"/>
+    <att name="shared_genes" value="60" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e143" label="0.124" source="1" target="13">
+    <att name="weight" value="0.1237" type="real"/>
+    <att name="shared_genes" value="23" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e144" label="0.159" source="7" target="13">
+    <att name="weight" value="0.1588" type="real"/>
+    <att name="shared_genes" value="37" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e145" label="0.159" source="8" target="13">
+    <att name="weight" value="0.1588" type="real"/>
+    <att name="shared_genes" value="37" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e146" label="0.195" source="14" target="13">
+    <att name="weight" value="0.1950" type="real"/>
+    <att name="shared_genes" value="62" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e147" label="0.721" source="12" target="13">
+    <att name="weight" value="0.7212" type="real"/>
+    <att name="shared_genes" value="150" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+  <edge id="e148" label="0.651" source="26" target="29">
+    <att name="weight" value="0.6512" type="real"/>
+    <att name="shared_genes" value="28" type="integer"/>
+    <graphics width="1.0" fill="#999999" cy:bend="0.3"/>
+  </edge>
+</graph>

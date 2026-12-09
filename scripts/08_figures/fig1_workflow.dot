@@ -13,7 +13,7 @@ digraph workflow {
     sx [label="S-PrediXcan\n(GTEx v8, 49 tissues)", fillcolor="#FFFFFF", color="#4C78A8"];
     tg [label="TWAS disease genes\n(947 unique genes)", fillcolor="#FFFFFF", color="#4C78A8"];
     dz [label="Disease Z-score vectors\n(49 tissues × 38 traits)", fillcolor="#B3CBE3", color="#4C78A8"];
-    gv [label="Genetic validation\n(colocalization · SMR · MAGMA)", fillcolor="#FFFFFF", color="#4C78A8", style="rounded,filled,dashed"];
+    gv [label="Genetic validation\n(colocalization · SMR · MAGMA · MR)", fillcolor="#FFFFFF", color="#4C78A8", style="rounded,filled,dashed"];
     sp1 [label="", width=4.8, height=0.02, style=invis];
     {rank=same; gw; sx; tg; dz; sp1;}
     dz -> tg -> sx -> gw [dir=back];
@@ -43,14 +43,12 @@ digraph workflow {
     label="4  Validation and characterization"; labelloc=t; fontsize=21;
     style="rounded,filled"; fillcolor="#F3EEF8"; color="#7B5BA6"; penwidth=1.2;
     ppi[label="PPI network / pathway /\ndruggability (TWAS)", fillcolor="#FFFFFF", color="#7B5BA6"];
-    mr [label="pQTL Mendelian randomization", fillcolor="#FFFFFF", color="#7B5BA6"];
     dt [label="DTSEA target enrichment", fillcolor="#FFFFFF", color="#7B5BA6"];
     at [label="ATC class + indication\nstratification", fillcolor="#FFFFFF", color="#7B5BA6"];
     ct [label="CTD cross-reference", fillcolor="#FFFFFF", color="#7B5BA6"];
     dk [label="Molecular docking /\nvirtual screening", fillcolor="#FFFFFF", color="#7B5BA6"];
     vt [label="Multi-evidence ranking\n(final candidates)", fillcolor="#DCD0EE", color="#7B5BA6", penwidth=1.6];
-    mr -> ppi [color="#7B5BA6", dir=back];
-    {rank=same; ppi; mr;}
+    {rank=same; ppi;}
     dt -> vt [color="#7B5BA6"];
     at -> vt [color="#7B5BA6"];
     ct -> vt [color="#7B5BA6"];
@@ -66,5 +64,4 @@ digraph workflow {
   cand -> ct [color="#7B5BA6"];
   cand -> dk [color="#7B5BA6"];
   tg -> ppi [color="#7B5BA6", style=dashed];
-  cand -> mr [color="#7B5BA6", style=dashed, constraint=false];
 }
