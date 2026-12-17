@@ -75,7 +75,22 @@ Table S19 is also never described in the Methods and never cited in the main tex
 
 ---
 
-### A4. Cardiovascular indication status of the 11 candidates — **main text vs Table 3 vs Table S15**
+### A4. Cardiovascular indication status of the 11 candidates — **RESOLVED 2026-12-17**
+
+Root cause: the InChIKey join in `38_indication_stratification.R` failed for 12 of the
+top-100 candidates whose LINCS InChIKey differs from the ChEMBL one in the stereochemistry
+block (same connectivity block), e.g. sirolimus (LINCS `QFJCIRLUMZQUOT-DENUVPQMSA-N` vs
+ChEMBL `QFJCIRLUMZQUOT-HPLJOQBZSA-N`), and vorinostat is absent from the LINCS pert_info
+file. Those candidates therefore had `has_cv = FALSE` and no indications in Table S15,
+while Table 3 (matched by name) was correct.
+
+Fix: added a name-based fallback (LINCS `pert_iname` -> ChEMBL `pref_name` ->
+`chembl_name_to_inchikey.csv`, built by `38a_build_chembl_name_map.py`), regenerated
+Table S15 and Fig. 6B, and added `max_phase_cv` (highest phase among cardiovascular
+indications) next to `max_phase` (all indications) so that Table 3 and Table S15 agree.
+Corrected numbers: 48 of 100 candidates have a ChEMBL indication record (was 30), 12 have
+a cardiovascular indication (was 8), so 88% (was 92%) lack one. Manuscript text updated
+accordingly (Results and Fig. 6 legend). The original note is kept below for the record.
 
 The main text says "seven of the 11 lacked any recorded cardiovascular indication", which is
 consistent with Table 3 (4 compounds carry one: sirolimus phase 3, genistein phase 2,

@@ -33,6 +33,14 @@ pert <- pert[pert_type == "trt_cp" & inchi_key != "-666" & !is.na(inchi_key)]
 pi2key <- unique(pert[, .(pert_iname, inchi_key)])
 norm <- function(x) gsub("[ -]+", "-", tolower(trimws(x)))
 
+# ChEMBL molecule name -> standard InChIKey (molecules with >=1 drug_indication),
+# used as a fallback when a LINCS InChIKey differs from the ChEMBL one in the
+# stereochemistry block (e.g. sirolimus, tretinoin)
+CHEMBL_NAME_MAP <- Sys.getenv("CHEMBL_NAME_MAP",
+                              "$DATA/derived/chembl_name_to_inchikey.csv")
+CHEMBL_NAME_MAP <- gsub("\\$DATA", DATA, CHEMBL_NAME_MAP)
+name_map <- fread(CHEMBL_NAME_MAP)
+
 # top100 candidate drugs (composite ranking)
 top100 <- comb[final_rank <= 100]
 top100[, dn := norm(drug_id)]
@@ -50,16 +58,38 @@ cv_kw <- c("heart", "cardiac", "cardiomyopathy", "myocardial", "coronary", "angi
 d[, is_cv := grepl(paste(cv_kw, collapse = "|"), mesh_heading, ignore.case = TRUE)]
 
 # Summarize indications per drug
-drug_ind <- d[, .(indications = paste(unique(mesh_heading), collapse = " | "),
-                  cv_inds = paste(unique(mesh_heading[is_cv == TRUE]), collapse = " | "),
-                  has_cv = any(is_cv),
-                  max_phase = max(max_phase_for_ind, na.rm = TRUE)),
-              by = pert_iname]
+summarise_ind <- function(x, bycol) {
+  x[, .(indications = paste(unique(mesh_heading), collapse = " | "),
+        cv_inds = paste(unique(mesh_heading[is_cv == TRUE]), collapse = " | "),
+        has_cv = any(is_cv),
+        max_phase = max(max_phase_for_ind, na.rm = TRUE),
+        max_phase_cv = if (any(is_cv)) max(max_phase_for_ind[is_cv == TRUE], na.rm = TRUE) else NA_real_),
+    by = bycol]
+}
+drug_ind <- summarise_ind(d, "pert_iname")
 
 # Merge back into the candidate list
 top100[, dn2 := norm(drug_id)]
 drug_ind[, dn2 := norm(pert_iname)]
 cand <- merge(top100, drug_ind, by = "dn2", all.x = TRUE)
+
+# ---- fallback: name -> ChEMBL InChIKey -> indication -----------------------
+cand_missing <- cand[is.na(indications), dn2]
+if (length(cand_missing) > 0) {
+  fb_key <- unique(name_map[norm_name %in% cand_missing, .(dn2 = norm_name, inchi_key)])
+  fb <- merge(fb_key, ind, by = "inchi_key", allow.cartesian = TRUE)
+  fb[, is_cv := grepl(paste(cv_kw, collapse = "|"), mesh_heading, ignore.case = TRUE)]
+  fb_ind <- summarise_ind(fb, "dn2")
+
+  cand <- merge(cand, fb_ind, by = "dn2", all.x = TRUE, suffixes = c("", ".fb"))
+  cand[, `:=`(
+    indications  = fifelse(is.na(indications),  indications.fb,  indications),
+    cv_inds      = fifelse(is.na(cv_inds),      cv_inds.fb,      cv_inds),
+    has_cv       = fifelse(is.na(has_cv),       has_cv.fb,       has_cv),
+    max_phase    = fifelse(is.na(max_phase),    max_phase.fb,    max_phase),
+    max_phase_cv = fifelse(is.na(max_phase_cv), max_phase_cv.fb, max_phase_cv))]
+  cand[, c("indications.fb", "cv_inds.fb", "has_cv.fb", "max_phase.fb", "max_phase_cv.fb") := NULL]
+}
 cand[is.na(has_cv), has_cv := FALSE]
 cand[, dn2 := NULL][, dn := NULL]
 
